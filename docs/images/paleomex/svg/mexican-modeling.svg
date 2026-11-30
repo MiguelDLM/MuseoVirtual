@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1620" height="560" viewBox="0 0 1620 560" role="img" aria-label="Three Key Data Modeling Solutions for Mexican Paleontology in Specify 7">
+  <defs>
+    <style>
+      .t-h1   { font: 800 21px 'Montserrat', system-ui, sans-serif; fill: #18181B; }
+      .t-body { font: 500 15px 'Inter', 'Segoe UI', system-ui, sans-serif; fill: #2B2B2B; }
+      .t-sub  { font: 600 13px 'Inter', 'Segoe UI', system-ui, sans-serif; fill: #5C5C5C; }
+      .t-mono { font: 700 13.5px 'Roboto Mono', ui-monospace, monospace; }
+      .t-tag  { font: 800 11.5px 'Roboto Mono', ui-monospace, monospace; letter-spacing: 0.06em; }
+    </style>
+    
+    <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#0090A3"/>
+    </marker>
+    <marker id="arrN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#18181B"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1620" height="560" rx="2" fill="#F8F9FA"/>
+
+  <!-- PANEL 1: MULTI-INSTITUTION IDs -->
+  <g>
+    <rect x="24" y="24" width="504" height="512" rx="2" fill="#FFFFFF" stroke="#00B8CC" stroke-width="1.25"/>
+    <path d="M24 24 h504 v72 h-504 z" fill="#0090A3"/>
+  </g>
+  <text x="52" y="52" class="t-tag" fill="#5CF0FF">SOLUTION 01 · ZERO ID COLLISIONS</text>
+  <text x="52" y="79" class="t-h1" style="fill:#FFFFFF;">Multi-Institution Catalog IDs</text>
+
+  <!-- Visual diagram inside Panel 1 -->
+  <g transform="translate(52, 124)">
+    <!-- Internal unique key -->
+    <rect x="96" y="0" width="256" height="68" rx="2" fill="#18181B"/>
+    <text x="224" y="26" text-anchor="middle" class="t-tag" fill="#00E5FF">INTERNAL UNIQUE KEY</text>
+    <text x="224" y="51" text-anchor="middle" class="t-mono" style="font-size:17px; fill:#FFFFFF;">PMV-004903</text>
+
+    <!-- Branching arrows -->
+    <path d="M168 68 V96 H94 V120" fill="none" stroke="#0090A3" stroke-width="2.5" marker-end="url(#arrT)"/>
+    <path d="M280 68 V96 H354 V120" fill="none" stroke="#0090A3" stroke-width="2.5" marker-end="url(#arrT)"/>
+
+    <!-- Institutional code -->
+    <rect x="0" y="124" width="198" height="104" rx="2" fill="#F0FAFC" stroke="#0090A3" stroke-width="1.2"/>
+    <text x="99" y="150" text-anchor="middle" class="t-tag" fill="#0090A3">ALTCATALOGNUMBER</text>
+    <text x="99" y="180" text-anchor="middle" class="t-mono" style="font-size:17px; fill:#18181B;">IGM-4903</text>
+    <text x="99" y="206" text-anchor="middle" class="t-sub">CPC-1234 · UMPE-712</text>
+
+    <!-- Historical / Transfer ID -->
+    <rect x="248" y="124" width="198" height="104" rx="2" fill="#FFFBF0" stroke="#B27400" stroke-width="1.2"/>
+    <text x="347" y="150" text-anchor="middle" class="t-tag" fill="#B27400">OTHERIDENTIFIER</text>
+    <text x="347" y="180" text-anchor="middle" class="t-mono" style="font-size:17px; fill:#7A4F00;">IGCU-120</text>
+    <text x="347" y="206" text-anchor="middle" class="t-sub">Legacy &amp; Repo History</text>
+
+    <!-- Takeaway box -->
+    <rect x="0" y="256" width="446" height="120" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/>
+    <text x="20" y="288" class="t-h1" style="font-size:16px; fill:#0090A3;">43 repositories, 1 unified catalog</text>
+    <text x="20" y="316" class="t-body">Internal keys prevent collisions across</text>
+    <text x="20" y="338" class="t-body">institutions while preserving every real</text>
+    <text x="20" y="360" class="t-body">and historical institutional catalog code.</text>
+  </g>
+
+  <!-- PANEL 2: STRATIGRAPHIC HORIZONS -->
+  <g>
+    <rect x="558" y="24" width="504" height="512" rx="2" fill="#FFFFFF" stroke="#FFB703" stroke-width="1.25"/>
+    <path d="M558 24 h504 v72 h-504 z" fill="#B27400"/>
+  </g>
+  <text x="586" y="52" class="t-tag" fill="#FFE08A">SOLUTION 02 · PRESERVING STRATIGRAPHY</text>
+  <text x="586" y="79" class="t-h1" style="fill:#FFFFFF;">Distinct Stratigraphic Horizons</text>
+
+  <!-- Illustrated Stratigraphic Outcrop Column -->
+  <g transform="translate(586, 124)">
+    <text x="0" y="14" class="t-tag" fill="#5C5C5C">LOCALITY: CFE / JESUS BONES (OAXACA)</text>
+    <!-- Geological strata layers -->
+    <g transform="translate(0, 28)">
+      <!-- Top layer N19 -->
+      <path d="M0 10 Q90 0 180 8 T360 6 L446 10 V60 H0 Z" fill="#FFE08A" stroke="#B27400" stroke-width="1.5"/>
+      <rect x="18" y="22" width="58" height="26" rx="2" fill="#B27400"/>
+      <text x="47" y="40" text-anchor="middle" class="t-mono" fill="#FFFFFF">N19</text>
+      <text x="92" y="40" class="t-body" style="font-weight:700;">Upper horizon · Younger assemblage</text>
+
+      <!-- Middle silt/tuff gap -->
+      <rect x="0" y="60" width="446" height="22" fill="#E4E4E7" stroke="#A0A0A0"/>
+      <text x="223" y="76" text-anchor="middle" class="t-sub" style="font-size:11px;">— Unfossiliferous tuff / sandstone beds —</text>
+
+      <!-- Mid layer N3 -->
+      <rect x="0" y="82" width="446" height="52" fill="#FED7AA" stroke="#EA580C" stroke-width="1.5"/>
+      <rect x="18" y="95" width="58" height="26" rx="2" fill="#C2410C"/>
+      <text x="47" y="113" text-anchor="middle" class="t-mono" fill="#FFFFFF">N3</text>
+      <text x="92" y="113" class="t-body" style="font-weight:700;">Middle horizon · Distinct level</text>
+
+      <!-- Lower layer N1 -->
+      <rect x="0" y="134" width="446" height="54" rx="0" fill="#D6D3D1" stroke="#78716C" stroke-width="1.5"/>
+      <rect x="18" y="148" width="58" height="26" rx="2" fill="#44403C"/>
+      <text x="47" y="166" text-anchor="middle" class="t-mono" fill="#FFFFFF">N1</text>
+      <text x="92" y="166" class="t-body" style="font-weight:700;">Basal horizon · Oldest assemblage</text>
+    </g>
+
+    <!-- Takeaway box -->
+    <rect x="0" y="256" width="446" height="120" rx="2" fill="#FFFBF0" stroke="#FFB703"/>
+    <text x="20" y="288" class="t-h1" style="font-size:16px; fill:#B27400;">Never lost by blind locality merging</text>
+    <text x="20" y="316" class="t-body">Shared site names keep exact horizon</text>
+    <text x="20" y="338" class="t-body">codes explicitly inside <tspan class="t-mono" fill="#7A4F00">localitydetail</tspan></text>
+    <text x="20" y="360" class="t-body">preserving biostratigraphic resolution.</text>
+  </g>
+
+  <!-- PANEL 3: RESEARCHERS & THESES -->
+  <g>
+    <rect x="1092" y="24" width="504" height="512" rx="2" fill="#FFFFFF" stroke="#18181B" stroke-width="1.25"/>
+    <path d="M1092 24 h504 v72 h-504 z" fill="#18181B"/>
+  </g>
+  <text x="1120" y="52" class="t-tag" fill="#00E5FF">SOLUTION 03 · ZERO DUPLICATE PEOPLE</text>
+  <text x="1120" y="79" class="t-h1" style="fill:#FFFFFF;">Researchers &amp; Thesis Lineage</text>
+
+  <!-- Visual Graph inside Panel 3 -->
+  <g transform="translate(1120, 124)">
+    <!-- 1 Agent node -->
+    <rect x="52" y="0" width="342" height="66" rx="2" fill="#18181B"/>
+    <circle cx="86" cy="33" r="20" fill="#00E5FF"/>
+    <text x="86" y="39" text-anchor="middle" style="font:800 15px 'Inter', sans-serif; fill:#18181B;">1</text>
+    <text x="118" y="29" style="font:700 14.5px 'Inter', sans-serif; fill:#FFFFFF;">Blanca E. Buitrón Sánchez</text>
+    <text x="118" y="49" class="t-mono" style="font-size:11.5px; fill:#A1A1AA;">agent · 0 duplicates</text>
+
+    <!-- Role branches -->
+    <path d="M150 66 V94 H104 V116" fill="none" stroke="#18181B" stroke-width="1.5" marker-end="url(#arrN)"/>
+    <path d="M296 66 V94 H342 V116" fill="none" stroke="#18181B" stroke-width="1.5" marker-end="url(#arrN)"/>
+
+    <rect x="10" y="120" width="188" height="44" rx="2" fill="#F0FAFC" stroke="#0090A3"/>
+    <text x="104" y="147" text-anchor="middle" style="font:700 13.5px 'Inter', sans-serif; fill:#1A1A1A;">74 Directed (Advisor)</text>
+
+    <rect x="248" y="120" width="188" height="44" rx="2" fill="#DFF6FA" stroke="#0090A3"/>
+    <text x="342" y="147" text-anchor="middle" style="font:700 13.5px 'Inter', sans-serif; fill:#006B7A;">1 Authored (Student)</text>
+
+    <!-- Converging to Thesis ReferenceWork -->
+    <path d="M104 164 V184 H223 V196" fill="none" stroke="#18181B" stroke-width="1.5" marker-end="url(#arrN)"/>
+    <path d="M342 164 V184 H223 V196" fill="none" stroke="#18181B" stroke-width="1.5"/>
+
+    <rect x="48" y="198" width="350" height="42" rx="2" fill="#F8F9FA" stroke="#18181B" stroke-width="1.6"/>
+    <text x="223" y="224" text-anchor="middle" class="t-mono" fill="#18181B">referencework (Thesis) → Citations</text>
+
+    <!-- Takeaway box -->
+    <rect x="0" y="256" width="446" height="120" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/>
+    <text x="20" y="288" class="t-h1" style="font-size:16px; fill:#1A1A1A;">Academic graph + specimen citations</text>
+    <text x="20" y="316" class="t-body">Advisor vs. student roles live in</text>
+    <text x="20" y="338" class="t-body"><tspan class="t-mono" fill="#1A1A1A">author.remarks</tspan> — so theses map</text>
+    <text x="20" y="360" class="t-body">mentorship AND cite real fossils.</text>
+  </g>
+
+  <!-- Aronnax Viewfinder Corner Marks -->
+  <g id="aronnax-corners" fill="none" stroke="#18181B" stroke-width="2">
+    <path d="M1 19 V1 H19"/>
+    <path d="M1601 1 H1619 V19"/>
+    <path d="M1 541 V559 H19"/>
+    <path d="M1601 559 H1619 V541"/>
+  </g>
+</svg>

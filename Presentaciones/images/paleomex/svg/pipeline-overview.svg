@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1640 530" class="ar-svg" role="img" aria-label="Paleo-Mex 9-step end-to-end pipeline">
+  <defs>
+    <marker id="pl-arrD" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#18181B"/></marker>
+    <marker id="pl-arrC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 Z" fill="#0090A3"/></marker>
+    <marker id="pl-arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#B27400"/></marker>
+    <pattern id="pl-grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#D8D8D8"/></pattern>
+  </defs>
+  <rect x="0" y="0" width="1640" height="530" fill="#F8F9FA"/>
+  <rect x="0" y="0" width="1640" height="530" fill="url(#pl-grid)"/>
+  <!-- Loop 1 Dashed Frame -->
+  <rect x="26" y="20" width="760" height="236" rx="2" fill="#FFFFFF" stroke="#B27400" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="48" y="44" class="svg-mono" font-size="11" fill="#B27400">// LOOP 01 · RECURSIVE LITERATURE DISCOVERY</text>
+  <!-- Loop 2 Dashed Frame -->
+  <rect x="816" y="274" width="798" height="236" rx="2" fill="#FFFFFF" stroke="#0090A3" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="838" y="298" class="svg-mono" font-size="11" fill="#0090A3">// LOOP 02 · HYBRID CURATION &amp; PUBLICATION</text>
+  <!-- TOP ROW: Steps 1..6 -->
+  <g transform="translate(46, 66)">
+    <rect x="0" y="0" width="212" height="112" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/>
+    <text x="16" y="26" class="svg-mono" font-size="11" font-weight="700" fill="#5C5C5C">01 // SEED</text>
+    <text x="16" y="58" class="svg-head" font-size="16" fill="#1A1A1A">Mexican Journals</text>
+    <text x="16" y="79" class="svg-head" font-size="16" fill="#1A1A1A">&amp; Theses</text>
+    <text x="16" y="99" class="svg-mono" font-size="10.5" fill="#5C5C5C">TESIUNAM · Regional</text>
+  </g>
+  <line x1="262" y1="122" x2="296" y2="122" stroke="#18181B" stroke-width="1.5" marker-end="url(#pl-arrD)"/>
+  <g transform="translate(306, 66)">
+    <rect x="0" y="0" width="216" height="112" rx="2" fill="#FFFFFF" stroke="#18181B" stroke-width="1.2"/>
+    <rect x="0" y="0" width="216" height="3" fill="#B27400"/>
+    <text x="16" y="26" class="svg-mono" font-size="11" font-weight="700" fill="#B27400">02 // BIBLIOGRAPHY</text>
+    <text x="16" y="58" class="svg-head" font-size="17" fill="#1A1A1A">Zotero</text>
+    <text x="16" y="80" class="svg-body" font-size="12.5" fill="#5C5C5C">Deduplicated PDFs,</text>
+    <text x="16" y="98" class="svg-body" font-size="12.5" fill="#5C5C5C">DOIs &amp; verified metadata</text>
+  </g>
+  <line x1="526" y1="122" x2="558" y2="122" stroke="#18181B" stroke-width="1.5" marker-end="url(#pl-arrD)"/>
+  <g transform="translate(568, 66)">
+    <rect x="0" y="0" width="198" height="112" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/>
+    <text x="16" y="26" class="svg-mono" font-size="11" font-weight="700" fill="#B27400">03 // EXPANSION</text>
+    <text x="16" y="58" class="svg-head" font-size="16" fill="#1A1A1A">Author &amp; Advisor</text>
+    <text x="16" y="79" class="svg-head" font-size="16" fill="#1A1A1A">Harvest</text>
+    <text x="16" y="99" class="svg-mono" font-size="10.5" fill="#5C5C5C">OpenAlex · Crossref</text>
+  </g>
+  <!-- Loop 1 return arc -->
+  <path d="M667 178 V224 H414 V184" fill="none" stroke="#B27400" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#pl-arrA)"/>
+  <rect x="444" y="210" width="192" height="24" rx="2" fill="#FFFFFF" stroke="#B27400"/>
+  <text x="540" y="226" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#B27400">NEW CO-AUTHORS &amp; THESES</text>
+  <line x1="772" y1="122" x2="824" y2="122" stroke="#18181B" stroke-width="1.5" marker-end="url(#pl-arrD)"/>
+  <g transform="translate(834, 66)">
+    <rect x="0" y="0" width="230" height="112" rx="2" fill="#FFFFFF" stroke="#A0A0A0"/>
+    <text x="16" y="26" class="svg-mono" font-size="11" font-weight="700" fill="#5C5C5C">04 // DISCOVERY</text>
+    <text x="16" y="58" class="svg-head" font-size="16.5" fill="#1A1A1A">NotebookLM</text>
+    <text x="16" y="80" class="svg-body" font-size="12.5" fill="#5C5C5C">Discover 43 Mexican</text>
+    <text x="16" y="98" class="svg-body" font-size="12.5" fill="#5C5C5C">collections &amp; acronyms</text>
+  </g>
+  <line x1="1068" y1="122" x2="1104" y2="122" stroke="#18181B" stroke-width="1.5" marker-end="url(#pl-arrD)"/>
+  <g transform="translate(1114, 66)">
+    <rect x="0" y="0" width="230" height="112" rx="2" fill="#FFFFFF" stroke="#0090A3"/>
+    <rect x="0" y="0" width="230" height="3" fill="#0090A3"/>
+    <text x="16" y="26" class="svg-mono" font-size="11" font-weight="700" fill="#0090A3">05 // GUARDRAIL</text>
+    <text x="16" y="58" class="svg-head" font-size="16.5" fill="#1A1A1A">PDF Text Check</text>
+    <text x="16" y="80" class="svg-body" font-size="12.5" fill="#5C5C5C">Literal catalog # check</text>
+    <text x="16" y="98" class="svg-mono" font-size="10.5" fill="#0090A3">SAFE / DOUBTFUL / SKIP</text>
+  </g>
+  <line x1="1348" y1="122" x2="1384" y2="122" stroke="#18181B" stroke-width="1.5" marker-end="url(#pl-arrD)"/>
+  <g transform="translate(1394, 66)">
+    <rect x="0" y="0" width="220" height="112" rx="2" fill="#FFFFFF" stroke="#A0A0A0"/>
+    <text x="16" y="26" class="svg-mono" font-size="11" font-weight="700" fill="#5C5C5C">06 // EXTRACTION</text>
+    <text x="16" y="56" class="svg-head" font-size="16" fill="#1A1A1A">NotebookLM &amp;</text>
+    <text x="16" y="77" class="svg-head" font-size="16" fill="#1A1A1A">DeepSeek API</text>
+    <text x="16" y="99" class="svg-mono" font-size="10.5" fill="#5C5C5C">Strict JSON + Parsers</text>
+  </g>
+  <!-- Turn-down connector -->
+  <path d="M1504 178 V224 H972 V320" fill="none" stroke="#18181B" stroke-width="1.8" marker-end="url(#pl-arrD)"/>
+  <rect x="1142" y="211" width="234" height="26" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+  <text x="1259" y="228" text-anchor="middle" class="svg-mono" font-size="11" fill="#0090A3">RECONCILED &amp; VERIFIED JSON</text>
+  <!-- BOTTOM LEFT: Dark Terminal Summary -->
+  <g transform="translate(26, 274)">
+    <rect x="0" y="0" width="760" height="236" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+    <rect x="0" y="0" width="760" height="3" fill="#0090A3"/>
+    <text x="32" y="38" class="svg-mono" font-size="11" fill="#0090A3">// ARCHITECTURE SUMMARY</text>
+    <text x="32" y="68" class="svg-head" font-size="21" fill="#1A1A1A">Two Self-Reinforcing Loops</text>
+    <rect x="32" y="92" width="336" height="114" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/>
+    <rect x="32" y="92" width="3" height="114" fill="#B27400"/>
+    <text x="50" y="120" class="svg-mono" font-size="12" font-weight="700" fill="#B27400">01 · RECURSIVE LITERATURE</text>
+    <text x="50" y="146" class="svg-body" font-size="13" fill="#2B2B2B">Bridges Mexican journals, theses</text>
+    <text x="50" y="167" class="svg-body" font-size="13" fill="#2B2B2B">&amp; international papers via authors</text>
+    <text x="50" y="188" class="svg-body" font-size="13" fill="#2B2B2B">and academic mentorship chains.</text>
+    <rect x="392" y="92" width="336" height="114" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/>
+    <rect x="392" y="92" width="3" height="114" fill="#0090A3"/>
+    <text x="410" y="120" class="svg-mono" font-size="12" font-weight="700" fill="#0090A3">02 · HYBRID CURATION</text>
+    <text x="410" y="146" class="svg-body" font-size="13" fill="#2B2B2B">Pairs Conseil MCP’s 75+ API tools</text>
+    <text x="410" y="167" class="svg-body" font-size="13" fill="#2B2B2B">with expert curators — who keep</text>
+    <text x="410" y="188" class="svg-body" font-size="13" fill="#2B2B2B">final edit lock over every field.</text>
+  </g>
+  <!-- BOTTOM RIGHT: Steps 7..9 -->
+  <g transform="translate(838, 326)">
+    <rect x="0" y="0" width="244" height="162" rx="2" fill="#F8F9FA" stroke="#18181B" stroke-width="1.2"/>
+    <rect x="0" y="0" width="244" height="3" fill="#1A1A1A"/>
+    <text x="18" y="28" class="svg-mono" font-size="11" font-weight="700" fill="#5C5C5C">07 // INTERNAL CORE</text>
+    <text x="18" y="60" class="svg-head" font-size="19" fill="#1A1A1A">Specify 7</text>
+    <text x="18" y="84" class="svg-body" font-size="13" fill="#5C5C5C">Internal MariaDB</text>
+    <text x="18" y="104" class="svg-body" font-size="13" fill="#5C5C5C">3 Paleontology Disciplines</text>
+    <rect x="18" y="122" width="208" height="24" rx="2" fill="#FFFFFF" stroke="#B27400"/>
+    <text x="122" y="138" text-anchor="middle" class="svg-mono" font-size="10" fill="#B27400">SENSITIVE GPS STAYS INSIDE</text>
+  </g>
+  <line x1="1086" y1="407" x2="1126" y2="407" stroke="#0090A3" stroke-width="1.8" marker-start="url(#pl-arrC)" marker-end="url(#pl-arrC)"/>
+  <g transform="translate(1134, 326)">
+    <rect x="0" y="0" width="218" height="162" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+    <rect x="0" y="0" width="218" height="3" fill="#0090A3"/>
+    <text x="18" y="28" class="svg-mono" font-size="11" font-weight="700" fill="#0090A3">08 // CURATION</text>
+    <text x="18" y="60" class="svg-head" font-size="18" fill="#1A1A1A">Conseil MCP</text>
+    <text x="18" y="84" class="svg-mono" font-size="11" fill="#5C5C5C">GBIF · PBDB · Macrostrat</text>
+    <text x="18" y="105" class="svg-body" font-size="13" fill="#2B2B2B">+ Human Curators</text>
+    <rect x="18" y="122" width="182" height="24" rx="2" fill="#F8F9FA" stroke="#0090A3"/>
+    <text x="109" y="138" text-anchor="middle" class="svg-mono" font-size="10" fill="#0090A3">AUDIT + HUMAN LOCK</text>
+  </g>
+  <line x1="1356" y1="407" x2="1388" y2="407" stroke="#0090A3" stroke-width="1.8" marker-end="url(#pl-arrC)"/>
+  <g transform="translate(1396, 326)">
+    <rect x="0" y="0" width="198" height="162" rx="2" fill="#FFFFFF" stroke="#0090A3" stroke-width="1.2"/>
+    <rect x="0" y="0" width="198" height="3" fill="#0090A3"/>
+    <text x="18" y="28" class="svg-mono" font-size="11" font-weight="700" fill="#0090A3">09 // OPEN ACCESS</text>
+    <text x="18" y="60" class="svg-head" font-size="18" fill="#1A1A1A">DwCA Export</text>
+    <text x="18" y="88" class="svg-body" font-size="13" fill="#5C5C5C">→ Paleo-Mex Site</text>
+    <text x="18" y="110" class="svg-body" font-size="13" fill="#5C5C5C">→ Faceted Portal</text>
+    <text x="18" y="132" class="svg-body" font-size="13" fill="#5C5C5C">→ GBIF-Ready</text>
+  </g>
+  <g fill="none" stroke="#1A1A1A" stroke-width="1.5"><path d="M1 17 V1 H17"/><path d="M1623 1 H1639 V17"/><path d="M1 513 V529 H17"/><path d="M1623 529 H1639 V513"/></g>
+</svg>

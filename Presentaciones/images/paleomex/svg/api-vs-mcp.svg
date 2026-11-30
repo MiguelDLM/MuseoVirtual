@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1620 490" class="ar-svg" role="img" aria-label="How APIs and Model Context Protocol MCP connect databases and AI assistants">
+  <defs>
+    <marker id="am-arrD" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 Z" fill="#18181B"/></marker>
+    <marker id="am-arrC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 Z" fill="#0090A3"/></marker>
+    <pattern id="am-grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#D8D8D8"/></pattern>
+  </defs>
+  <rect x="0" y="0" width="1620" height="490" fill="#F8F9FA"/>
+  <rect x="0" y="0" width="1620" height="490" fill="url(#am-grid)"/>
+  <!-- TOP ROW: API -->
+  <rect x="26" y="24" width="1568" height="206" rx="2" fill="#FFFFFF" stroke="#A0A0A0"/>
+  <rect x="26" y="24" width="4" height="206" fill="#1A1A1A"/>
+  <text x="58" y="54" class="svg-mono" font-size="11" fill="#5C5C5C">// 01 · APPLICATION PROGRAMMING INTERFACE</text>
+  <text x="58" y="80" class="svg-head" font-size="20" fill="#1A1A1A">API — Structured Request Desk Between Databases</text>
+  <g transform="translate(58, 102)">
+    <rect x="0" y="0" width="276" height="102" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/>
+    <text x="138" y="34" text-anchor="middle" class="svg-head" font-size="15.5" fill="#1A1A1A">Research Script</text>
+    <text x="138" y="58" text-anchor="middle" class="svg-body" font-size="13.5" fill="#5C5C5C">Replaces manual clicks</text>
+    <text x="138" y="78" text-anchor="middle" class="svg-body" font-size="13.5" fill="#5C5C5C">across 10 websites</text>
+    <line x1="286" y1="36" x2="438" y2="36" stroke="#18181B" stroke-width="1.6" marker-end="url(#am-arrD)"/>
+    <text x="362" y="26" text-anchor="middle" class="svg-mono" font-size="11.5" fill="#1A1A1A">GET /taxon?q=Equus</text>
+    <line x1="438" y1="68" x2="286" y2="68" stroke="#0090A3" stroke-width="1.6" marker-end="url(#am-arrC)"/>
+    <text x="362" y="88" text-anchor="middle" class="svg-mono" font-size="11.5" fill="#0090A3">{ JSON: valid }</text>
+    <rect x="450" y="0" width="266" height="102" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+    <text x="583" y="34" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#0090A3">// API ENDPOINT</text>
+    <text x="583" y="61" text-anchor="middle" class="svg-head" font-size="16" fill="#1A1A1A">GBIF · Crossref · PBDB</text>
+    <text x="583" y="83" text-anchor="middle" class="svg-body" font-size="12.5" fill="#5C5C5C">Machine-readable schema</text>
+    <line x1="726" y1="51" x2="804" y2="51" stroke="#18181B" stroke-width="1.6" marker-end="url(#am-arrD)"/>
+    <rect x="816" y="0" width="688" height="102" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/>
+    <text x="844" y="35" class="svg-head" font-size="15.5" fill="#1A1A1A">For Paleontologists:</text>
+    <text x="844" y="61" class="svg-body" font-size="14" fill="#5C5C5C">Turns weeks of manual copy-pasting DOIs, taxa, and formations</text>
+    <text x="844" y="82" class="svg-body" font-size="14" fill="#5C5C5C">into fast, reproducible, verifiable database checks.</text>
+  </g>
+  <!-- BOTTOM ROW: MCP -->
+  <rect x="26" y="250" width="1568" height="216" rx="2" fill="#FFFFFF" stroke="#A0A0A0"/>
+  <rect x="26" y="250" width="4" height="216" fill="#0090A3"/>
+  <text x="58" y="280" class="svg-mono" font-size="11" fill="#0090A3">// 02 · MODEL CONTEXT PROTOCOL</text>
+  <text x="58" y="306" class="svg-head" font-size="20" fill="#1A1A1A">MCP — Grounding AI Assistants in Live, Auditable Tools</text>
+  <g transform="translate(58, 328)">
+    <rect x="0" y="0" width="292" height="114" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/>
+    <text x="146" y="32" text-anchor="middle" class="svg-head" font-size="15.5" fill="#1A1A1A">AI Curation Assistant</text>
+    <rect x="28" y="45" width="236" height="26" rx="2" fill="#FFFFFF" stroke="#B27400" stroke-dasharray="3 2"/>
+    <text x="146" y="62" text-anchor="middle" class="svg-mono" font-size="11" fill="#B27400" text-decoration="line-through">GUESSING FROM MEMORY</text>
+    <text x="146" y="96" text-anchor="middle" class="svg-mono" font-size="11.5" font-weight="700" fill="#0090A3">[✓] CALLS LIVE VERIFIED TOOLS</text>
+    <line x1="302" y1="57" x2="394" y2="57" stroke="#0090A3" stroke-width="1.8" marker-start="url(#am-arrC)" marker-end="url(#am-arrC)"/>
+    <rect x="406" y="0" width="334" height="114" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+    <rect x="406" y="0" width="334" height="3" fill="#0090A3"/>
+    <text x="573" y="31" text-anchor="middle" class="svg-mono" font-size="10" fill="#0090A3">OPEN STANDARD · SAFETY GUARDRAILS</text>
+    <text x="573" y="62" text-anchor="middle" class="svg-head" font-size="19" fill="#1A1A1A">MCP Tool Bridge</text>
+    <rect x="428" y="76" width="290" height="24" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/>
+    <text x="573" y="92" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">Atomic Edits · Audit Logs · Permissions</text>
+    <line x1="750" y1="57" x2="842" y2="57" stroke="#0090A3" stroke-width="1.8" marker-start="url(#am-arrC)" marker-end="url(#am-arrC)"/>
+    <rect x="854" y="0" width="650" height="114" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/>
+    <text x="880" y="30" class="svg-mono" font-size="10.5" fill="#5C5C5C">// AUTHORITATIVE LIVE DATABASES</text>
+    <g transform="translate(880, 44)">
+      <rect x="0" y="0" width="132" height="50" rx="2" fill="#FFFFFF" stroke="#0090A3" stroke-width="1.2"/><text x="66" y="30" text-anchor="middle" class="svg-mono" font-size="13" font-weight="700" fill="#0090A3">Specify 7</text>
+      <rect x="146" y="0" width="110" height="50" rx="2" fill="#FFFFFF" stroke="#A0A0A0"/><text x="201" y="30" text-anchor="middle" class="svg-mono" font-size="13" fill="#1A1A1A">Zotero</text>
+      <rect x="270" y="0" width="94" height="50" rx="2" fill="#FFFFFF" stroke="#A0A0A0"/><text x="317" y="30" text-anchor="middle" class="svg-mono" font-size="13" fill="#1A1A1A">GBIF</text>
+      <rect x="378" y="0" width="94" height="50" rx="2" fill="#FFFFFF" stroke="#A0A0A0"/><text x="425" y="30" text-anchor="middle" class="svg-mono" font-size="13" fill="#1A1A1A">PBDB</text>
+      <rect x="486" y="0" width="112" height="50" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/><text x="542" y="30" text-anchor="middle" class="svg-mono" font-size="12" fill="#0090A3">+12 APIs</text>
+    </g>
+  </g>
+  <g fill="none" stroke="#1A1A1A" stroke-width="1.5"><path d="M1 17 V1 H17"/><path d="M1603 1 H1619 V17"/><path d="M1 473 V489 H17"/><path d="M1603 489 H1619 V473"/></g>
+</svg>

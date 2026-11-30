@@ -1,0 +1,665 @@
+---
+pagetitle: "Paleo-Mex — Reuniting Mexico’s Published Fossil Record"
+format:
+  revealjs:
+    theme: white
+    transition: slide
+    center: false
+    slide-number: true
+    width: 1920
+    height: 1080
+    margin: 0.055
+    css:
+      - styles_paleovirtual.css
+      - styles_paleomex.css
+    logo: images/paleomex/paleo-mex-logo-solo.svg
+    footer: "Paleo-Mex · Museo Virtual Nacional · museovirtualnacional.com/paleo-mex/"
+    menu: true
+    controls: true
+    progress: true
+    chalkboard: true
+---
+
+## {.center}
+
+::: {.columns}
+::: {.column width="58%"}
+<p class="ar-eyebrow">// MUSEO VIRTUAL NACIONAL · OPEN PALEONTOLOGY</p>
+
+<h1 style="border:none; font-size: 2.75em; margin-top: 0.05em; color: #1A1A1A;">Paleo-Mex</h1>
+
+<h3 style="color: #0090A3; font-weight: 600; margin-bottom: 0.7em;">Reuniting Mexico’s Published Fossil Record</h3>
+
+**E. Miguel Díaz de León Muñoz**  
+*Museo Virtual Nacional*
+
+<div style="margin-top: 0.85em; font-size: 0.88em; font-family: var(--font-mono);">
+&gt; [museovirtualnacional.com/paleo-mex/](https://museovirtualnacional.com/paleo-mex/)
+</div>
+
+<div class="logo-strip compact" style="justify-content: flex-start; margin-top: 1.05em;">
+  <span class="logo-strip-label">STACK //</span>
+  <img src="images/paleomex/logos/specify_logo.svg" alt="Specify 7">
+  <img src="images/paleomex/logos/zotero.svg" alt="Zotero">
+  <img src="images/paleomex/logos/mariadb.svg" alt="MariaDB">
+  <img src="images/paleomex/logos/gbif.svg" alt="GBIF">
+  <img src="images/paleomex/logos/pbdb.png" alt="PBDB">
+  <img src="images/paleomex/logos/tdwg.svg" alt="TDWG Darwin Core">
+</div>
+
+:::
+
+::: {.column .center-text width="42%"}
+<div class="ar-viewfinder ar-corners">
+  <span class="c-tl"></span><span class="c-tr"></span><span class="c-bl"></span><span class="c-br"></span>
+  <img src="images/paleomex/paleo-mex-logo-solo.svg" alt="Paleo-Mex emblem" style="width: 72%; margin: 0.8em auto 0.2em auto; display: block;">
+</div>
+
+
+:::
+:::
+
+::: {.notes}
+Welcome everyone. Today I want to share the story behind Paleo-Mex — how the idea was born from a very practical frustration every paleontologist working in Mexico has faced, the workflow we built to reunite Mexico’s published fossil record, and the open platform already live today.
+
+:::
+
+---
+
+## The Blind Spot in Global Fossil Databases
+
+::: {.columns}
+::: {.column width="38%"}
+
+<div class="logo-banner-pair">
+  <img src="images/paleomex/logos/pbdb.png" alt="Paleobiology Database">
+</div>
+
+Global platforms like **PBDB** transformed macroevolution — **but leave one practical question open**:
+
+<ul class="step-list" style="margin-top: 0.55em !important;">
+  <li><span class="step-num navy">1</span><div><strong>Occurrences ≠ museum drawers:</strong> PBDB tells us <em>that</em> a taxon occurred, rarely <em>where</em> the fossil sits today.</div></li>
+  <li><span class="step-num amber">2</span><div><strong>Scattered literature:</strong> locating a specimen or checking an identification means searching decades of PDFs &amp; theses.</div></li>
+  <li><span class="step-num">3</span><div><strong>The data already exists:</strong> locked inside thousands of published works across 43 Mexican repositories.</div></li>
+</ul>
+
+:::
+
+::: {.column width="62%"}
+<div class="svg-stage tall">
+  {{< include images/paleomex/svg/blind-spot-gap.svg >}}
+</div>
+:::
+:::
+
+::: {.notes}
+Start with the everyday pain point. When you need to examine a holotype or referred specimen from Mexico, PBDB can point you to a locality and an old reference, but not to the drawer where the fossil actually sits.
+
+:::
+
+---
+
+## The Mexican Collection Paradox
+
+<div class="svg-stage">
+  {{< include images/paleomex/svg/mexico-collection-paradox.svg >}}
+</div>
+
+::: {.principle-box .amber}
+**Key question:** Can we build an open, specimen-level catalog of Mexican paleontology **without** putting fossil sites at risk or waiting decades for every institution to build its own web portal?
+
+:::
+
+::: {.notes}
+Emphasize respect for curators' concerns: protecting fossil localities from looting and illegal collecting is real and valid. Any solution must separate internal, sensitive curatorial data from safe, public-facing records.
+
+:::
+
+---
+
+## The Paleo-Mex Pipeline at a Glance
+
+<div class="svg-stage">
+  {{< include images/paleomex/svg/pipeline-overview.svg >}}
+</div>
+
+<div class="logo-strip compact">
+  <span class="logo-strip-label">PIPELINE STACK //</span>
+  <img src="images/paleomex/logos/zotero.svg" alt="Zotero">
+  <img src="images/paleomex/logos/openalex.svg" alt="OpenAlex">
+  <img src="images/paleomex/logos/notebooklm.svg" alt="NotebookLM">
+  <img src="images/paleomex/logos/deepseek.svg" alt="DeepSeek">
+  <img src="images/paleomex/logos/specify_logo.svg" alt="Specify 7">
+  <img src="images/paleomex/logos/mcp.svg" alt="MCP">
+  <img src="images/paleomex/logos/tdwg.svg" alt="Darwin Core">
+</div>
+
+::: {.notes}
+Give the audience the full roadmap up front before zooming into any tool. Four clear stages: (1) gather literature into Zotero, (2) extract and verify specimens against the PDF text, (3) store and curate them in Specify 7 with Conseil MCP + human experts, and (4) publish safe Darwin Core snapshots online.
+
+:::
+
+---
+
+## Step 1 — Recursive Literature & Thesis Harvesting
+
+::: {.columns}
+::: {.column width="47%"}
+<div class="logo-chip-row">
+  <span class="logo-chip"><img src="images/paleomex/logos/zotero.svg" alt="Zotero"> Source of Truth</span>
+  <span class="logo-chip"><img src="images/paleomex/logos/openalex.svg" alt="OpenAlex"></span>
+  <span class="logo-chip"><img src="images/paleomex/logos/crossref.svg" alt="Crossref"></span>
+</div>
+
+We use **Zotero** not just as a citation plugin, but as our centralized, deduplicated **bibliographic database**:
+
+<ul class="step-list" style="margin-top: 0.45em !important;">
+  <li><span class="step-num navy">1</span><div><strong>Seed national journals:</strong> Batch-import Mexican paleontological &amp; geological journals into <strong>Zotero</strong>.</div></li>
+  <li><span class="step-num">2</span><div><strong>Extract community:</strong> Parse all contributing authors, co-authors &amp; thesis advisors.</div></li>
+  <li><span class="step-num">3</span><div><strong>Harvest global output:</strong> Query <strong>OpenAlex / Crossref / Unpaywall</strong> for each researcher’s broader work.</div></li>
+  <li><span class="step-num amber">4</span><div><strong>Batch thesis download:</strong> Harvest Mexican theses (<strong>UNAM / TESIUNAM</strong> &amp; university repositories).</div></li>
+  <li><span class="step-num amber">5</span><div><strong>Close the loop:</strong> Every newly discovered student, advisor, or co-author feeds back into Step 2.</div></li>
+</ul>
+
+:::
+
+::: {.column width="53%"}
+<div class="svg-stage tall">
+  {{< include images/paleomex/svg/recursive-harvest.svg >}}
+</div>
+:::
+:::
+
+::: {.notes}
+Introduce Zotero right where it enters the workflow. Highlight why recursion was a game-changer: starting only from one journal misses papers Mexican paleontologists published abroad, and starting only from international journals misses Mexican theses and local bulletins. Recursion bridges both worlds.
+
+:::
+
+---
+
+## Step 2 — Finding Collections & Preventing AI Hallucinations
+
+<div class="logo-vs-header" style="justify-content: flex-start; gap: 1em;">
+  <div class="logo-chip"><img src="images/paleomex/logos/notebooklm.svg" alt="NotebookLM"> Collection Discovery</div>
+  <div class="logo-chip" style="border-color:#0090A3;">Automated PDF Text Check (Python / Regex)</div>
+</div>
+
+<div class="svg-stage tall">
+  {{< include images/paleomex/svg/screening-funnel.svg >}}
+</div>
+
+::: {.notes}
+This is crucial for scientific credibility. Paleontologists are rightly skeptical of AI inventing data. By checking literal PDF text deterministically first, we guarantee that every catalog number actually appears in the original document — and we save huge effort by skipping papers with zero cataloged specimens.
+
+:::
+
+---
+
+## Step 3 — Extracting Structured Specimen Records
+
+::: {.columns}
+::: {.column width="50%"}
+<div class="logo-banner-pair">
+  <img src="images/paleomex/logos/notebooklm.svg" alt="NotebookLM" style="height: 36px !important; max-height: 36px !important;">
+  <img src="images/paleomex/logos/deepseek.svg" alt="DeepSeek" style="height: 38px !important; max-height: 38px !important;">
+</div>
+
+### Dual Extraction Strategy
+- **AI-assisted extraction** on `SAFE` narrative papers → strict compact JSON per specimen:
+  <div class="pill-row" style="margin: 0.45em 0 0.65em 0;">
+    <span class="pill navy">Catalog # &amp; sub-parts</span>
+    <span class="pill teal">Taxon ID</span>
+    <span class="pill amber">Age &amp; Ma</span>
+    <span class="pill amber">Formation &amp; Locality</span>
+    <span class="pill">Anatomical element</span>
+    <span class="pill navy">Source &amp; IsFigured</span>
+  </div>
+- **Deterministic local parsers** for dense **type catalogs** &amp; **plate captions** where exact rules outperform LLMs.
+- **Sub-part consolidation:** Multi-part codes (`UMPE-712A, B, C`) normalize cleanly into linked records.
+
+:::
+
+::: {.column width="50%"}
+<div class="pm-card navy" style="padding: 0.65em 0.9em;">
+<div class="pm-card-title">Strict Compact Specimen JSON</div>
+
+```json
+{
+  "id": "4903",
+  "tax": "Gregorymys veloxikua",
+  "age": "Late Oligocene",
+  "loc": "Yolomecatl, Oaxaca",
+  "ctx": "Chilapa Formation",
+  "desc": "Right dentary with p4-m2",
+  "src": "Jimenez-Hidalgo_2018",
+  "img": 1
+}
+```
+</div>
+
+::: {.pm-card .teal style="margin-top: 0.6em;"}
+<div class="pm-card-title">Verification &amp; Taxonomic Resolution</div>
+- Every extracted ID is **verified against the original PDF text**; missed numbers are re-queried by name.
+- Taxonomic lineages resolved pre-load via:
+<div class="logo-chip-row" style="margin: 0.35em 0 0 0;">
+  <span class="logo-chip"><img src="images/paleomex/logos/gbif.svg" alt="GBIF"></span>
+  <span class="logo-chip"><img src="images/paleomex/logos/pbdb.png" alt="PBDB"> PBDB</span>
+</div>
+:::
+
+:::
+:::
+
+::: {.notes}
+Explain that we use the right tool for each document: NotebookLM and DeepSeek API for narrative papers, and deterministic local parsers for dense type catalogs (like the 1989 IGM type catalog or 2013 fossil plants catalog).
+
+:::
+
+---
+
+## Where Do We Store It? Why Not Excel?
+
+<div class="logo-vs-header">
+  <div class="logo-chip"><img src="images/paleomex/logos/excel.svg" alt="Microsoft Excel"> Flat Spreadsheet (Excel / CSV)</div>
+  <div class="logo-chip" style="border-color:#0090A3;"><img src="images/paleomex/logos/mariadb.svg" alt="MariaDB"> Relational Engine</div>
+</div>
+
+<div class="svg-stage">
+  {{< include images/paleomex/svg/excel-vs-relational.svg >}}
+</div>
+
+::: {.notes}
+Now that we have tens of thousands of structured specimen records, where do they live? Paleontologists love Excel for quick analyses, but for curating a national multi-collection catalog over decades, flat tables corrupt taxonomy, citations, and locality consistency. A relational database like MariaDB solves this natively.
+
+:::
+
+---
+
+## Specify 7: Built for Natural History Collections
+
+::: {.columns}
+::: {.column width="42%"}
+<div class="logo-banner-pair">
+  <img src="images/paleomex/logos/specify_logo.svg" alt="Specify 7" style="height: 62px !important; max-height: 62px !important;">
+</div>
+
+Open-source **Collection Management System** built on **MariaDB**, trusted by natural history museums worldwide.
+
+<ul class="step-list" style="margin-top: 0.6em !important;">
+  <li><span class="step-num">1</span><div><strong>Four Hierarchical Trees:</strong> Taxonomy, Geography, Chronostratigraphy &amp; Lithostratigraphy.</div></li>
+  <li><span class="step-num">2</span><div><strong>Specimen-Centric Model:</strong> One fossil links to multiple identifications (determinations), citations, IDs &amp; loans.</div></li>
+  <li><span class="step-num navy">3</span><div><strong>3 Separate Disciplines:</strong> Vertebrates, Invertebrates &amp; Paleobotany.</div></li>
+  <li><span class="step-num amber">4</span><div><strong>Internal Curation First:</strong> User permissions, edit history &amp; private locality fields stay inside.</div></li>
+</ul>
+
+:::
+
+::: {.column width="58%"}
+<div class="svg-stage tall">
+  {{< include images/paleomex/svg/specify7-schema.svg >}}
+</div>
+:::
+:::
+
+::: {.notes}
+Specify 7 wraps the relational power of MariaDB in a data model designed specifically by and for museum curators. Notice how Paleo Context (chronostratigraphy + lithostratigraphy) and identification history are first-class citizens.
+
+:::
+
+---
+
+## Adapting Specify 7 to Mexican Paleontology
+
+Adapted to a **national multi-collection scale** without altering Specify 7’s core database schema:
+
+<div class="svg-stage tall">
+  {{< include images/paleomex/svg/mexican-modeling.svg >}}
+</div>
+
+::: {.notes}
+This slide shows real paleontological data modeling decisions. The thesis example is especially resonant for Mexican paleontologists: modeling theses as Reference Works lets us map academic mentorship AND link specimens cited in those theses using the exact same table.
+
+:::
+
+---
+
+## Scaling Curation: What Are APIs and MCP?
+
+<div class="logo-vs-header" style="justify-content: flex-start; gap: 1em;">
+  <div class="logo-chip"><img src="images/paleomex/logos/mcp.svg" alt="Model Context Protocol"> Model Context Protocol (Open Standard)</div>
+  <div class="logo-chip"><img src="images/paleomex/logos/specify_short_logo.svg" alt="Specify 7"> + Live Scientific APIs</div>
+</div>
+
+<div class="svg-stage">
+  {{< include images/paleomex/svg/api-vs-mcp.svg >}}
+</div>
+
+::: {.principle-box}
+**In short:** APIs let *databases* talk to each other. **MCP** lets an *AI assistant* safely query those APIs and work inside Specify 7 as a supervised curation helper.
+
+:::
+
+::: {.notes}
+Once 39,000 specimens are inside Specify 7, how do you audit taxonomy, formations, and citations at scale without manually checking 10 websites per record? Introduce APIs and MCP right here — keeping it completely jargon-free.
+
+:::
+
+---
+
+## Conseil MCP: Connecting Specify 7 to Global Science
+
+::: {.columns}
+::: {.column .center-text width="29%"}
+![](images/paleomex/conseil_logo.png){width="82%" fig-align="center"}
+
+<div class="logo-chip-row" style="justify-content: center;">
+  <span class="logo-chip"><img src="images/paleomex/logos/mcp.svg" alt="MCP"> MCP Server</span>
+  <span class="logo-chip"><img src="images/paleomex/logos/specify_short_logo.svg" alt="Specify 7"> 75+ Tools</span>
+</div>
+
+<p class="small-note"><em>Named after Prof. Aronnax’s meticulous taxonomist in Jules Verne’s "20,000 Leagues".</em></p>
+
+:::
+
+::: {.column width="71%"}
+Our open-source **MCP server** bridging **Specify 7** with global scientific databases to audit, enrich &amp; curate safely:
+
+::: {.pm-card .teal style="margin-bottom: 0.5em;"}
+<div class="pm-card-title">Taxonomy &amp; Nomenclature</div>
+<div class="logo-chip-row" style="margin: 0;">
+  <span class="logo-chip"><img src="images/paleomex/logos/gbif.svg" alt="GBIF"></span>
+  <span class="logo-chip"><img src="images/paleomex/logos/pbdb.png" alt="PBDB"> PBDB</span>
+  <span class="logo-chip"><img src="images/paleomex/logos/wikidata.svg" alt="Wikidata"> Wikidata</span>
+  <span class="pill teal">Catalogue of Life</span>
+  <span class="pill teal">WoRMS</span>
+</div>
+:::
+
+::: {.pm-card .amber style="margin-bottom: 0.5em;"}
+<div class="pm-card-title">Stratigraphy &amp; Geography</div>
+<div class="logo-chip-row" style="margin: 0;">
+  <span class="logo-chip"><img src="images/paleomex/logos/macrostrat.svg" alt="Macrostrat"> Macrostrat</span>
+  <span class="pill amber">Nominatim (OSM)</span>
+  <span class="pill amber">Elevation (DEM)</span>
+</div>
+:::
+
+::: {.pm-card .navy style="margin-bottom: 0.5em;"}
+<div class="pm-card-title">Literature, Researchers &amp; Specimen Media</div>
+<div class="logo-chip-row" style="margin: 0;">
+  <span class="logo-chip"><img src="images/paleomex/logos/zotero.svg" alt="Zotero"></span>
+  <span class="logo-chip"><img src="images/paleomex/logos/crossref.svg" alt="Crossref"></span>
+  <span class="logo-chip"><img src="images/paleomex/logos/openalex.svg" alt="OpenAlex"></span>
+  <span class="logo-chip"><img src="images/paleomex/logos/orcid.svg" alt="ORCID"> ORCID</span>
+  <span class="pill navy">Unpaywall</span>
+  <span class="pill navy">BHL</span>
+  <span class="pill navy">iDigBio</span>
+  <span class="pill navy">MorphoSource</span>
+  <span class="pill navy">Plazi</span>
+</div>
+:::
+
+::: {.principle-box style="margin-top: 0.4em;"}
+**Built-in safety:** Blocks destructive schema edits, runs atomic transactions, and logs every curatorial change.
+:::
+
+:::
+:::
+
+::: {.notes}
+Introduce Conseil — our own open-source MCP server. Highlight how a single curation workflow can cross-check a taxon against GBIF, PBDB, CoL, and WoRMS simultaneously, verify formations in Macrostrat, check extant vs. extinct status, and pull verified bibliography from Zotero and Crossref.
+
+:::
+
+---
+
+## Step 4 — Hybrid Curation & Human Authority
+
+<div class="logo-vs-header" style="justify-content: flex-start; gap: 0.85em;">
+  <div class="logo-chip"><img src="images/paleomex/logos/specify_logo.svg" alt="Specify 7"></div>
+  <div class="logo-chip"><img src="images/paleomex/conseil_logo.png" alt="Conseil MCP"> Conseil MCP</div>
+  <div class="logo-chip"><img src="images/paleomex/logos/gbif.svg" alt="GBIF"></div>
+  <div class="logo-chip"><img src="images/paleomex/logos/pbdb.png" alt="PBDB"> PBDB</div>
+  <div class="logo-chip"><img src="images/paleomex/logos/macrostrat.svg" alt="Macrostrat"> Macrostrat</div>
+  <div class="logo-chip"><img src="images/paleomex/logos/zotero.svg" alt="Zotero"></div>
+</div>
+
+<div class="svg-stage tall">
+  {{< include images/paleomex/svg/hybrid-curation.svg >}}
+</div>
+
+::: {.notes}
+Stress the human-in-the-loop philosophy: automation handles scale and API cross-checking across thousands of records, while human paleontologists retain absolute authority — any field edited manually in Specify 7 is permanently locked from automated overwrites.
+
+:::
+
+---
+
+## Protecting Localities While Opening Science (DwCA)
+
+<div class="logo-vs-header">
+  <div class="logo-chip"><img src="images/paleomex/logos/specify_logo.svg" alt="Specify 7"> Internal Vault</div>
+  <div class="logo-chip" style="border-color:#B27400;"><img src="images/paleomex/logos/tdwg.svg" alt="Darwin Core"> Darwin Core Archive (DwCA)</div>
+  <div class="logo-chip" style="border-color:#0090A3;"><img src="images/paleomex/logos/gbif.svg" alt="GBIF"> + Open Portal</div>
+</div>
+
+<div class="svg-stage">
+  {{< include images/paleomex/svg/internal-vs-public.svg >}}
+</div>
+
+::: {.principle-box}
+**Darwin Core (DwCA):** Specify 7 natively exports standardized `.zip` snapshots (`occurrence.txt` + `meta.xml` + `eml.xml`) — protecting exact GPS coordinates &amp; private 3D models while making published specimens immediately searchable online and **GBIF-ready**.
+
+:::
+
+::: {.notes}
+This directly answers the paradox raised on Slide 3. By keeping Specify 7 internal and exporting controlled Darwin Core Archive (DwCA) snapshots, sensitive coordinates or private 3D models never leak, while the public portal and GBIF receive clean, standardized specimen records with DOIs.
+
+:::
+
+---
+
+## Paleo-Mex, PBDB & GBIF: Complementary Ecosystems
+
+<table>
+<thead>
+<tr>
+  <th style="width:20%;">Dimension</th>
+  <th style="width:40%;"><span class="th-logo-wrap"><img src="images/paleomex/logos/pbdb.png" alt="PBDB"> Paleobiology Database</span></th>
+  <th style="width:40%;"><span class="th-logo-wrap"><img src="images/paleomex/paleo-mex-logo-solo.svg" alt="Paleo-Mex"> Paleo-Mex</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Primary Unit</strong></td>
+  <td>Fossil <strong>occurrences</strong> (taxon + locality + age)</td>
+  <td>Individual <strong>cataloged physical specimens</strong></td>
+</tr>
+<tr>
+  <td><strong>Repository Tracking</strong></td>
+  <td>Rarely tracks institutional catalog # or drawer</td>
+  <td><strong>Core mission:</strong> links every fossil to its collection &amp; ID</td>
+</tr>
+<tr>
+  <td><strong>Literature Coverage</strong></td>
+  <td>Global; centered on major international journals</td>
+  <td><strong>Mexico-focused:</strong> national journals, bulletins &amp; <strong>theses</strong></td>
+</tr>
+<tr>
+  <td><strong>Taxon &amp; Academic Context</strong></td>
+  <td>Single accepted opinion; plain author strings</td>
+  <td>Full <strong>identification history</strong> + <strong>researcher &amp; thesis graph</strong></td>
+</tr>
+<tr>
+  <td><strong>Standard &amp; Best Use</strong></td>
+  <td>PBDB API · Global macroevolution &amp; diversity curves</td>
+  <td><strong>Specify 7 + DwCA (GBIF-ready)</strong> · Specimen discovery &amp; curation</td>
+</tr>
+</tbody>
+</table>
+
+::: {.principle-box style="margin-top: 0.7em;"}
+**Built to work together:** Paleo-Mex queries the **PBDB API** via Conseil MCP to validate taxonomy &amp; fossil status, and exports standard **Darwin Core (DwCA)** datasets ready for **GBIF**.
+
+:::
+
+::: {.notes}
+Make it clear that Paleo-Mex is not trying to replace PBDB — we actively use PBDB via Conseil MCP to validate taxonomy and extant/extinct status, and export Darwin Core Archives compatible with GBIF. They serve complementary needs.
+
+:::
+
+---
+
+## Paleo-Mex in Numbers (September 2026)
+
+::: {.card-grid-4}
+::: {.kpi-card}
+<span class="kpi-number">39,021</span>
+<span class="kpi-label">Specimens</span>
+<span class="kpi-sub">Cataloged across 3 disciplines</span>
+:::
+
+::: {.kpi-card}
+<span class="kpi-number">5,059</span>
+<span class="kpi-label">Species &amp; Taxa</span>
+<span class="kpi-sub">Resolved taxonomic trees</span>
+:::
+
+::: {.kpi-card}
+<span class="kpi-number">43</span>
+<span class="kpi-label">Collections</span>
+<span class="kpi-sub">Mapped across Mexico</span>
+:::
+
+::: {.kpi-card}
+<span class="kpi-number">866</span>
+<span class="kpi-label">Publications</span>
+<span class="kpi-sub">Directly cited by specimens</span>
+:::
+:::
+
+<div class="svg-stage" style="margin-top: 0.55em;">
+  {{< include images/paleomex/svg/results-breakdown.svg >}}
+</div>
+
+::: {.notes}
+Pause here to let the scale sink in. Starting from scattered PDFs and a single public institutional catalog, Paleo-Mex now integrates over 39,000 specimens, 5,000+ taxa, 43 Mexican collections, and 804 researchers.
+
+:::
+
+---
+
+## Inside the Live Platform: `museovirtualnacional.com/paleo-mex/`
+
+Five integrated public modules generated directly from **Specify 7**:
+
+::: {.card-grid-3}
+::: {.pm-card .teal}
+<div class="pm-card-title">
+  <span class="pm-icon-badge teal"><svg viewBox="0 0 24 24"><path d="M12 3v6m0 0-5 4m5-4 5 4M7 13v4m10-4v4"/><circle cx="12" cy="3" r="1.5"/><circle cx="7" cy="19" r="2"/><circle cx="17" cy="19" r="2"/></svg></span>
+  Taxonomy Explorer
+</div>
+
+Interactive pruned trees for **Vertebrates**, **Invertebrates**, and **Paleobotany** with live clade counts.
+
+:::
+
+::: {.pm-card .navy}
+<div class="pm-card-title">
+  <span class="pm-icon-badge navy"><svg viewBox="0 0 24 24"><path d="M3 21h18M4 10h16M6 10v8M10 10v8M14 10v8M18 10v8M12 3l9 7H3l9-7z"/></svg></span>
+  Collections Directory
+</div>
+
+Georeferenced guide to **43 Mexican collections** (`IGM`, `DP-INAH`, `CPC`, `IHNFG`, `UMPE`…) with specimen &amp; paper counts.
+
+:::
+
+::: {.pm-card .amber}
+<div class="pm-card-title">
+  <span class="pm-icon-badge amber"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.5"/><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><path d="M10 10.5 6.5 7.5M14 10.5l3.5-3M10.2 13.8 7.5 16.5M13.8 13.8l2.7 2.7"/></svg></span>
+  Researcher Network
+</div>
+
+Interactive graph of **804 Mexican paleontologists**, exploring co-authorship clusters &amp; thesis lineages.
+
+:::
+:::
+
+::: {.card-grid-2 style="margin-top: 0.7em;"}
+::: {.pm-card .navy}
+<div class="pm-card-title">
+  <span class="pm-icon-badge navy"><svg viewBox="0 0 24 24"><path d="M6 3h9l5 5v13H6z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span>
+  Publications Index
+</div>
+
+Searchable bibliography of **866 cited works** with verified authors, journals, years &amp; DOIs from **Zotero**.
+
+:::
+
+::: {.pm-card .teal}
+<div class="pm-card-title">
+  <span class="pm-icon-badge teal"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M8 11h6M11 8v6"/></svg></span>
+  Open Specimen Web Portal
+</div>
+
+**Faceted search** (collection, taxon, age, formation, state), interactive **map**, specimen cards &amp; one-click **CSV export**.
+
+:::
+:::
+
+::: {.notes}
+If you have internet access during the talk, this is a great moment to switch briefly to the browser and do a 2-minute live demo of `museovirtualnacional.com/paleo-mex/` and the faceted Web Portal.
+
+:::
+
+---
+
+## Impact, Collaboration & Next Steps
+
+::: {.columns}
+::: {.column width="58%"}
+### What Paleo-Mex Demonstrates
+- Open paleontological data and **fossil site protection can coexist**.
+- **Specify 7 + Darwin Core + Zotero + Conseil MCP** make national-scale curation achievable.
+
+### Next Steps
+<ul class="step-list" style="margin-top: 0.35em !important;">
+  <li><span class="step-num">1</span><div><strong>Institutional partnerships:</strong> Inviting curators to validate &amp; co-curate their collections.</div></li>
+  <li><span class="step-num">2</span><div><strong>Closing literature gaps:</strong> Expanding recursive harvesting of regional bulletins &amp; historic theses.</div></li>
+  <li><span class="step-num navy">3</span><div><strong>Direct GBIF publication:</strong> Publishing verified DwCA snapshots to the global biodiversity network.</div></li>
+  <li><span class="step-num amber">4</span><div><strong>Open-source replication:</strong> Reusing this stack across Latin American paleontology.</div></li>
+</ul>
+
+:::
+
+::: {.column .center-text width="42%"}
+<div class="ar-viewfinder ar-corners" style="padding: 1.1em 1em;">
+  <span class="c-tl"></span><span class="c-tr"></span><span class="c-bl"></span><span class="c-br"></span>
+  <img src="images/paleomex/paleo-mex-horizontal.svg" alt="Paleo-Mex" style="width: 92%; margin: 0.3em auto; display: block;">
+</div>
+
+::: {.pm-card .teal style="text-align: center; margin-top: 0.7em;"}
+<div class="pm-card-title" style="justify-content: center;">// Explore &amp; Collaborate</div>
+
+<span class="mono">[museovirtualnacional.com/paleo-mex/](https://museovirtualnacional.com/paleo-mex/)</span>
+
+**Thank you! Questions?**
+
+:::
+
+<div class="logo-strip compact" style="margin-top: 0.65em;">
+  <img src="images/paleomex/logos/specify_short_logo.svg" alt="Specify 7">
+  <img src="images/paleomex/logos/zotero.svg" alt="Zotero">
+  <img src="images/paleomex/logos/mariadb.svg" alt="MariaDB">
+  <img src="images/paleomex/logos/pbdb.png" alt="PBDB">
+  <img src="images/paleomex/logos/gbif.svg" alt="GBIF">
+  <img src="images/paleomex/logos/mcp.svg" alt="MCP">
+</div>
+
+:::
+:::
+
+::: {.notes}
+Close with an invitation to collaborate: Paleo-Mex is built for the paleontological community. Curators, students, and researchers can help verify records, flag missing theses, or adopt Specify 7 + Conseil for their own collections.
+
+:::

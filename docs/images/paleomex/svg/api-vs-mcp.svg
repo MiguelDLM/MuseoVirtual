@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1620" height="520" viewBox="0 0 1620 520" role="img" aria-label="How APIs and Model Context Protocol MCP Work Together">
+  <defs>
+    <style>
+      .t-h1   { font: 800 22px 'Montserrat', system-ui, sans-serif; }
+      .t-h2   { font: 700 16.5px 'Montserrat', system-ui, sans-serif; }
+      .t-body { font: 500 14.5px 'Inter', 'Segoe UI', system-ui, sans-serif; fill: #2B2B2B; }
+      .t-mono { font: 700 13px 'Roboto Mono', ui-monospace, monospace; }
+      .t-tag  { font: 800 11.5px 'Roboto Mono', ui-monospace, monospace; letter-spacing: 0.06em; }
+    </style>
+    
+    <marker id="arrN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#18181B"/>
+    </marker>
+    <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#0090A3"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1620" height="520" rx="2" fill="#F8F9FA"/>
+
+  <!-- TOP ROW: API (Application Programming Interface) -->
+  <g>
+    <rect x="26" y="24" width="1568" height="218" rx="2" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1.2"/>
+    <rect x="26" y="24" width="12" height="218" rx="2" fill="#18181B"/>
+  </g>
+  <text x="64" y="58" class="t-tag" fill="#18181B">01 · APPLICATION PROGRAMMING INTERFACE</text>
+  <text x="64" y="88" class="t-h1" fill="#18181B">API — Structured Request Desk Between Databases</text>
+
+  <!-- API Flow Boxes -->
+  <g transform="translate(64, 112)">
+    <!-- Box 1: Script -->
+    <rect x="0" y="0" width="270" height="104" rx="2" fill="#F8F9FA" stroke="#0090A3" stroke-width="1.6"/>
+    <text x="135" y="38" text-anchor="middle" class="t-h2" fill="#1A1A1A">Research Script</text>
+    <text x="135" y="62" text-anchor="middle" class="t-body">Replaces manual clicks</text>
+    <text x="135" y="83" text-anchor="middle" class="t-body">across 10 websites</text>
+
+    <!-- Bidirectional arrow 1 -->
+    <line x1="280" y1="38" x2="430" y2="38" stroke="#18181B" stroke-width="1.5" marker-end="url(#arrN)"/>
+    <text x="355" y="28" text-anchor="middle" class="t-mono" fill="#18181B">GET /taxon?q=Equus</text>
+    <line x1="430" y1="68" x2="280" y2="68" stroke="#0090A3" stroke-width="1.5" marker-end="url(#arrT)"/>
+    <text x="355" y="88" text-anchor="middle" class="t-mono" fill="#0090A3">{ JSON: valid }</text>
+
+    <!-- Box 2: API Desk -->
+    <rect x="444" y="0" width="260" height="104" rx="2" fill="#18181B"/>
+    <text x="574" y="40" text-anchor="middle" class="t-tag" fill="#00E5FF">API ENDPOINT</text>
+    <text x="574" y="68" text-anchor="middle" class="t-h2" style="fill:#FFFFFF;">GBIF · Crossref · PBDB</text>
+    <text x="574" y="89" text-anchor="middle" style="font:500 12.5px 'Inter', sans-serif; fill:#A0A0A0;">Machine-readable rules</text>
+
+    <!-- Arrow to outcome -->
+    <line x1="714" y1="52" x2="800" y2="52" stroke="#18181B" stroke-width="1.5" marker-end="url(#arrN)"/>
+
+    <!-- Box 3: Payoff -->
+    <rect x="814" y="0" width="684" height="104" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1.5"/>
+    <text x="844" y="38" class="t-h2" fill="#18181B">For Paleontologists:</text>
+    <text x="844" y="66" class="t-body">Turns weeks of manual copy-pasting DOIs, taxa, and formations</text>
+    <text x="844" y="88" class="t-body">into fast, reproducible, verifiable database checks.</text>
+  </g>
+
+  <!-- BOTTOM ROW: MCP (Model Context Protocol) -->
+  <g>
+    <rect x="26" y="264" width="1568" height="232" rx="2" fill="#FFFFFF" stroke="#00B8CC" stroke-width="1.25"/>
+    <rect x="26" y="264" width="12" height="232" rx="2" fill="#0090A3"/>
+  </g>
+  <text x="64" y="298" class="t-tag" fill="#0090A3">02 · MODEL CONTEXT PROTOCOL</text>
+  <text x="64" y="328" class="t-h1" fill="#04222A">MCP — Grounding AI Assistants in Live, Auditable Tools</text>
+
+  <g transform="translate(64, 352)">
+    <!-- Box 1: AI Assistant with anti-hallucination pill -->
+    <rect x="0" y="0" width="290" height="118" rx="2" fill="#F0FAFC" stroke="#0090A3" stroke-width="1.2"/>
+    <text x="145" y="34" text-anchor="middle" class="t-h2" fill="#18181B">AI Curation Assistant</text>
+    <rect x="34" y="48" width="222" height="26" rx="2" fill="#FEE2E2"/>
+    <text x="145" y="66" text-anchor="middle" style="font:700 12px 'Inter', sans-serif; fill:#991B1B; text-decoration:line-through;">Guessing from Memory</text>
+    <text x="145" y="100" text-anchor="middle" style="font:700 13px 'Inter', sans-serif; fill:#0090A3;">✓ Calls real verified tools</text>
+
+    <!-- Connector to MCP Bridge -->
+    <line x1="300" y1="59" x2="394" y2="59" stroke="#0090A3" stroke-width="3" marker-start="url(#arrT)" marker-end="url(#arrT)"/>
+
+    <!-- Box 2: MCP Protocol + Safety Shield -->
+    <rect x="406" y="0" width="330" height="118" rx="2" fill="#0090A3"/>
+    <text x="571" y="34" text-anchor="middle" class="t-tag" fill="#5CF0FF">OPEN STANDARD · SAFETY GUARDRAILS</text>
+    <text x="571" y="65" text-anchor="middle" class="t-h1" style="fill:#FFFFFF; font-size:21px;">MCP Tool Bridge</text>
+    <rect x="436" y="79" width="270" height="26" rx="2" fill="rgba(255,255,255,0.16)"/>
+    <text x="571" y="97" text-anchor="middle" style="font:700 12px 'Inter', sans-serif; fill:#FFFFFF;">Atomic Edits · Audit Logs · Read/Write Rules</text>
+
+    <!-- Connector to Live Databases -->
+    <line x1="746" y1="59" x2="840" y2="59" stroke="#0090A3" stroke-width="3" marker-start="url(#arrT)" marker-end="url(#arrT)"/>
+
+    <!-- Box 3: Authoritative Live Systems -->
+    <rect x="852" y="0" width="646" height="118" rx="2" fill="#FFFBF0" stroke="#B27400" stroke-width="1.2"/>
+    <text x="880" y="32" class="t-tag" fill="#B27400">LIVE AUTHORITATIVE DATABASES</text>
+    <g transform="translate(880, 48)">
+      <rect x="0" y="0" width="132" height="52" rx="2" fill="#FFFFFF" stroke="#0090A3" stroke-width="1.6"/>
+      <text x="66" y="31" text-anchor="middle" class="t-h2" fill="#0090A3" style="font-size:15px;">Specify 7</text>
+
+      <rect x="148" y="0" width="112" height="52" rx="2" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1.5"/>
+      <text x="204" y="31" text-anchor="middle" class="t-h2" fill="#18181B" style="font-size:15px;">Zotero</text>
+
+      <rect x="276" y="0" width="96" height="52" rx="2" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1.5"/>
+      <text x="324" y="31" text-anchor="middle" class="t-h2" fill="#18181B" style="font-size:15px;">GBIF</text>
+
+      <rect x="388" y="0" width="96" height="52" rx="2" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1.5"/>
+      <text x="436" y="31" text-anchor="middle" class="t-h2" fill="#18181B" style="font-size:15px;">PBDB</text>
+
+      <rect x="500" y="0" width="92" height="52" rx="2" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1.5"/>
+      <text x="546" y="31" text-anchor="middle" class="t-h2" fill="#18181B" style="font-size:14px;">+12 APIs</text>
+    </g>
+  </g>
+
+  <!-- Aronnax Viewfinder Corner Marks -->
+  <g id="aronnax-corners" fill="none" stroke="#18181B" stroke-width="2">
+    <path d="M1 19 V1 H19"/>
+    <path d="M1601 1 H1619 V19"/>
+    <path d="M1 501 V519 H19"/>
+    <path d="M1601 519 H1619 V501"/>
+  </g>
+</svg>

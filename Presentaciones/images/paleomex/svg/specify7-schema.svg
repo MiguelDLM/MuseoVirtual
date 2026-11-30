@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 620" class="ar-svg" role="img" aria-label="Specify 7 specimen-centric relational model">
+  <defs>
+    <marker id="s7-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#5C5C5C"/></marker>
+    <marker id="s7-arrC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#0090A3"/></marker>
+    <pattern id="s7-grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#D8D8D8"/></pattern>
+  </defs>
+  <rect x="0" y="0" width="880" height="620" fill="#F8F9FA"/>
+  <rect x="0" y="0" width="880" height="620" fill="url(#s7-grid)"/>
+  <!-- Top Band: Four Controlled Trees -->
+  <rect x="28" y="22" width="824" height="122" rx="2" fill="#FFFFFF" stroke="#0090A3" stroke-width="1" stroke-dasharray="5 3"/>
+  <text x="48" y="46" class="svg-mono" font-size="11" fill="#0090A3">// FOUR CONTROLLED HIERARCHICAL TREES</text>
+  <g transform="translate(48, 60)">
+    <rect x="0" y="0" width="184" height="66" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/><text x="92" y="28" text-anchor="middle" class="svg-head" font-size="14" fill="#1A1A1A">Taxonomy</text><text x="92" y="49" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#5C5C5C">Kingdom → Species</text>
+    <rect x="200" y="0" width="184" height="66" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/><text x="292" y="28" text-anchor="middle" class="svg-head" font-size="14" fill="#1A1A1A">Geography</text><text x="292" y="49" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#5C5C5C">Country → Local</text>
+    <rect x="400" y="0" width="184" height="66" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/><text x="492" y="28" text-anchor="middle" class="svg-head" font-size="14" fill="#1A1A1A">Chronostratigraphy</text><text x="492" y="49" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#5C5C5C">Eon → Epoch / Age</text>
+    <rect x="600" y="0" width="184" height="66" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/><text x="692" y="28" text-anchor="middle" class="svg-head" font-size="14" fill="#1A1A1A">Lithostratigraphy</text><text x="692" y="49" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#5C5C5C">Group → Formation</text>
+  </g>
+  <!-- Edges to Trees -->
+  <line x1="168" y1="212" x2="144" y2="132" stroke="#0090A3" stroke-width="1.5" marker-end="url(#s7-arrC)"/>
+  <line x1="704" y1="212" x2="368" y2="132" stroke="#0090A3" stroke-width="1.4" marker-end="url(#s7-arrC)"/>
+  <line x1="704" y1="212" x2="540" y2="132" stroke="#0090A3" stroke-width="1.4" marker-end="url(#s7-arrC)"/>
+  <line x1="704" y1="212" x2="732" y2="132" stroke="#0090A3" stroke-width="1.4" marker-end="url(#s7-arrC)"/>
+  <!-- Edges from Core -->
+  <line x1="336" y1="340" x2="216" y2="292" stroke="#5C5C5C" stroke-width="1.5" marker-end="url(#s7-arr)"/>
+  <line x1="544" y1="340" x2="664" y2="292" stroke="#5C5C5C" stroke-width="1.5" marker-end="url(#s7-arr)"/>
+  <line x1="340" y1="398" x2="224" y2="452" stroke="#5C5C5C" stroke-width="1.5" marker-end="url(#s7-arr)"/>
+  <line x1="540" y1="398" x2="656" y2="452" stroke="#5C5C5C" stroke-width="1.5" marker-end="url(#s7-arr)"/>
+  <line x1="440" y1="422" x2="440" y2="462" stroke="#5C5C5C" stroke-width="1.5" marker-end="url(#s7-arr)"/>
+  <!-- Middle Nodes -->
+  <rect x="44" y="214" width="248" height="74" rx="2" fill="#FFFFFF" stroke="#A0A0A0"/>
+  <text x="168" y="245" text-anchor="middle" class="svg-head" font-size="16" fill="#1A1A1A">Determinations</text>
+  <text x="168" y="268" text-anchor="middle" class="svg-body" font-size="12.5" fill="#5C5C5C">Current + Full Taxon History</text>
+  <rect x="576" y="214" width="260" height="74" rx="2" fill="#FFFFFF" stroke="#A0A0A0"/>
+  <text x="706" y="245" text-anchor="middle" class="svg-head" font-size="16" fill="#1A1A1A">Locality &amp; Paleo Context</text>
+  <text x="706" y="268" text-anchor="middle" class="svg-body" font-size="12.5" fill="#5C5C5C">Horizon · Age · Formation</text>
+  <!-- Center Core Hub -->
+  <rect x="296" y="320" width="288" height="102" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+  <rect x="296" y="320" width="288" height="3" fill="#0090A3"/>
+  <text x="440" y="348" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#0090A3">// SPECIMEN-CENTRIC CORE</text>
+  <text x="440" y="378" text-anchor="middle" class="svg-head" font-size="20" fill="#1A1A1A">Collection Object</text>
+  <text x="440" y="401" text-anchor="middle" class="svg-body" font-size="13" fill="#5C5C5C">Physical Fossil Specimen</text>
+  <!-- Bottom Nodes -->
+  <rect x="44" y="456" width="240" height="74" rx="2" fill="#FFFFFF" stroke="#A0A0A0"/>
+  <rect x="44" y="456" width="3" height="74" fill="#B27400"/>
+  <text x="164" y="487" text-anchor="middle" class="svg-head" font-size="15.5" fill="#1A1A1A">Citations → Papers</text>
+  <text x="164" y="510" text-anchor="middle" class="svg-body" font-size="12.5" fill="#5C5C5C">Reference Works &amp; Theses</text>
+  <rect x="320" y="466" width="240" height="64" rx="2" fill="#FFFFFF" stroke="#A0A0A0"/>
+  <text x="440" y="494" text-anchor="middle" class="svg-head" font-size="15" fill="#1A1A1A">Preps, Media &amp; Loans</text>
+  <text x="440" y="515" text-anchor="middle" class="svg-body" font-size="12" fill="#5C5C5C">3D Models · Images · Audits</text>
+  <rect x="596" y="456" width="240" height="74" rx="2" fill="#FFFFFF" stroke="#A0A0A0"/>
+  <rect x="596" y="456" width="3" height="74" fill="#0090A3"/>
+  <text x="716" y="487" text-anchor="middle" class="svg-head" font-size="15.5" fill="#1A1A1A">Other Identifiers</text>
+  <text x="716" y="510" text-anchor="middle" class="svg-body" font-size="12.5" fill="#5C5C5C">Institutional &amp; Legacy IDs</text>
+  <!-- Bottom 3-Discipline Bar -->
+  <g transform="translate(44, 554)">
+    <rect x="0" y="0" width="792" height="44" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+    <text x="22" y="27" class="svg-mono" font-size="11" fill="#5C5C5C">3 DISCIPLINES //</text>
+    <rect x="158" y="9" width="198" height="26" rx="2" fill="#F8F9FA" stroke="#0090A3" stroke-width="1"/>
+    <text x="257" y="26" text-anchor="middle" class="svg-mono" font-size="11.5" fill="#0090A3">VERTEBRATES (PMV)</text>
+    <rect x="372" y="9" width="214" height="26" rx="2" fill="#F8F9FA" stroke="#B27400" stroke-width="1"/>
+    <text x="479" y="26" text-anchor="middle" class="svg-mono" font-size="11.5" fill="#B27400">INVERTEBRATES (PMI)</text>
+    <rect x="602" y="9" width="172" height="26" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="688" y="26" text-anchor="middle" class="svg-mono" font-size="11.5" fill="#2B2B2B">PALEOBOTANY (PMB)</text>
+  </g>
+  <g fill="none" stroke="#1A1A1A" stroke-width="1.5"><path d="M1 17 V1 H17"/><path d="M863 1 H879 V17"/><path d="M1 603 V619 H17"/><path d="M863 619 H879 V603"/></g>
+</svg>

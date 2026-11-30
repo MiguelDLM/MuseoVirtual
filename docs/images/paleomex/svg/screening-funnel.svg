@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1620" height="500" viewBox="0 0 1620 500" role="img" aria-label="Collection Discovery and Anti-Hallucination Regex Oracle Funnel">
+  <defs>
+    <style>
+      .t-h    { font: 800 19px 'Montserrat', system-ui, sans-serif; }
+      .t-h2   { font: 700 16px 'Montserrat', system-ui, sans-serif; }
+      .t-body { font: 500 14px 'Inter', 'Segoe UI', system-ui, sans-serif; fill: #2B2B2B; }
+      .t-mono { font: 700 13px 'Roboto Mono', ui-monospace, monospace; }
+      .t-tag  { font: 800 11.5px 'Roboto Mono', ui-monospace, monospace; letter-spacing: 0.06em; }
+    </style>
+    
+    <marker id="arrN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#18181B"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#0090A3"/>
+    </marker>
+    <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#B27400"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#B91C1C"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1620" height="500" rx="2" fill="#F8F9FA"/>
+
+  <!-- STAGE 1: PDF CORPUS -->
+  <g transform="translate(26, 130)">
+    <rect x="0" y="0" width="218" height="236" rx="2" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1.2"/>
+    <!-- Stacked document icon -->
+    <rect x="74" y="28" width="70" height="84" rx="2" fill="#E4E4E7" stroke="#A1A1AA" stroke-width="1.5"/>
+    <rect x="64" y="38" width="70" height="84" rx="2" fill="#FFFFFF" stroke="#18181B" stroke-width="1.25"/>
+    <line x1="78" y1="62" x2="120" y2="62" stroke="#A0A0A0" stroke-width="3" stroke-linecap="round"/>
+    <line x1="78" y1="76" x2="120" y2="76" stroke="#A0A0A0" stroke-width="3" stroke-linecap="round"/>
+    <line x1="78" y1="90" x2="108" y2="90" stroke="#0090A3" stroke-width="3" stroke-linecap="round"/>
+    <text x="109" y="156" text-anchor="middle" class="t-h" fill="#18181B">Cached PDFs</text>
+    <text x="109" y="182" text-anchor="middle" class="t-body">Journals, books</text>
+    <text x="109" y="202" text-anchor="middle" class="t-body">&amp; Mexican theses</text>
+  </g>
+
+  <line x1="248" y1="248" x2="292" y2="248" stroke="#18181B" stroke-width="3" marker-end="url(#arrN)"/>
+
+  <!-- STAGE 2: NOTEBOOKLM ACRONYM DISCOVERY -->
+  <g transform="translate(302, 54)">
+    <rect x="0" y="0" width="388" height="390" rx="2" fill="#FFFFFF" stroke="#18181B" stroke-width="1.25"/>
+    <path d="M0 0 h388 v70 h-388 z" fill="#18181B"/>
+    <text x="24" y="29" class="t-tag" fill="#00E5FF">STEP 2A · DISCOVERY</text>
+    <text x="24" y="54" class="t-h" style="fill:#FFFFFF;">NotebookLM Acronym Map</text>
+
+    <text x="24" y="102" class="t-body">Scans harvested notebooks to discover</text>
+    <text x="24" y="124" class="t-body">every Mexican collection &amp; legacy code:</text>
+
+    <!-- Acronym pills -->
+    <g transform="translate(24, 146)">
+      <rect x="0" y="0" width="76" height="34" rx="2" fill="#DFF6FA"/><text x="38" y="22" text-anchor="middle" class="t-mono" fill="#006B7A">IGM</text>
+      <rect x="86" y="0" width="84" height="34" rx="2" fill="#FFF3D1"/><text x="128" y="22" text-anchor="middle" class="t-mono" fill="#7A4F00">IGCU</text>
+      <rect x="180" y="0" width="110" height="34" rx="2" fill="#F0FAFC"/><text x="235" y="22" text-anchor="middle" class="t-mono" fill="#1A1A1A">DP-INAH</text>
+
+      <rect x="0" y="44" width="76" height="34" rx="2" fill="#E4E4E7"/><text x="38" y="66" text-anchor="middle" class="t-mono" fill="#18181B">CPC</text>
+      <rect x="86" y="44" width="90" height="34" rx="2" fill="#E4E4E7"/><text x="131" y="66" text-anchor="middle" class="t-mono" fill="#18181B">IHNFG</text>
+      <rect x="186" y="44" width="86" height="34" rx="2" fill="#E4E4E7"/><text x="229" y="66" text-anchor="middle" class="t-mono" fill="#18181B">UMPE</text>
+
+      <rect x="0" y="88" width="82" height="34" rx="2" fill="#E4E4E7"/><text x="41" y="110" text-anchor="middle" class="t-mono" fill="#18181B">FCMP</text>
+      <rect x="92" y="88" width="82" height="34" rx="2" fill="#E4E4E7"/><text x="133" y="110" text-anchor="middle" class="t-mono" fill="#18181B">ERNO</text>
+      <rect x="184" y="88" width="136" height="34" rx="2" fill="#E4E4E7"/><text x="252" y="110" text-anchor="middle" class="t-mono" fill="#18181B">MHN-UABCS</text>
+    </g>
+
+    <!-- Big count badge -->
+    <rect x="24" y="294" width="340" height="72" rx="2" fill="#F0FAFC" stroke="#00B8CC" stroke-width="1.6"/>
+    <text x="46" y="340" style="font:800 38px 'Inter', sans-serif; fill:#0090A3;">43</text>
+    <text x="108" y="324" class="t-h2" fill="#18181B">National Directory</text>
+    <text x="108" y="347" class="t-body" style="font-size:13px;">Mapped paleontological collections</text>
+  </g>
+
+  <line x1="694" y1="248" x2="738" y2="248" stroke="#18181B" stroke-width="3" marker-end="url(#arrN)"/>
+
+  <!-- STAGE 3: DETERMINISTIC REGEX ORACLE -->
+  <g transform="translate(748, 54)">
+    <rect x="0" y="0" width="398" height="390" rx="2" fill="#FFFFFF" stroke="#0090A3" stroke-width="1.5"/>
+    <path d="M0 0 h398 v70 h-398 z" fill="#0090A3"/>
+    <text x="24" y="29" class="t-tag" fill="#5CF0FF">STEP 2B · ANTI-HALLUCINATION SHIELD</text>
+    <text x="24" y="54" class="t-h" style="fill:#FFFFFF;">Local Python Regex Oracle</text>
+
+    <text x="24" y="102" class="t-body">Deterministically scans literal PDF text</text>
+    <text x="24" y="124" class="t-body">before any LLM touches extraction:</text>
+
+    <!-- Code/OCR box -->
+    <rect x="24" y="144" width="350" height="114" rx="2" fill="#18181B"/>
+    <text x="42" y="172" class="t-tag" fill="#00E5FF">OCR-TOLERANT PATTERN MATCHING</text>
+    <text x="42" y="200" class="t-mono" fill="#FFFFFF">IGM-4903  ·  1GM 4903  ·  I G M</text>
+    <text x="42" y="224" class="t-mono" fill="#FFB703">Literal PDF ground-truth list</text>
+    <text x="42" y="246" class="t-mono" fill="#A1A1AA">No match in PDF → unverified ✕</text>
+
+    <!-- Rule box -->
+    <rect x="24" y="276" width="350" height="90" rx="2" fill="#FFFBF0" stroke="#FFB703" stroke-width="1.6"/>
+    <text x="42" y="303" class="t-tag" fill="#B27400">GOLDEN ANTI-HALLUCINATION RULE</text>
+    <text x="42" y="328" class="t-body" style="font-weight:700; fill:#18181B;">AI never decides which fossils exist —</text>
+    <text x="42" y="350" class="t-body" style="font-weight:700; fill:#18181B;">only what the PDF says about them.</text>
+  </g>
+
+  <!-- 3 OUTPUT LANES -->
+  <path d="M1146 168 H1190 V112 H1226" fill="none" stroke="#0090A3" stroke-width="3.2" marker-end="url(#arrG)"/>
+  <line x1="1146" y1="248" x2="1226" y2="248" stroke="#B27400" stroke-width="3.2" marker-end="url(#arrA)"/>
+  <path d="M1146 328 H1190 V384 H1226" fill="none" stroke="#B91C1C" stroke-width="3.2" marker-end="url(#arrR)"/>
+
+  <!-- LANE 1: SAFE -->
+  <g transform="translate(1236, 56)">
+    <rect x="0" y="0" width="358" height="112" rx="2" fill="#F0FAFC" stroke="#0090A3" stroke-width="1.5"/>
+    <rect x="18" y="18" width="76" height="28" rx="2" fill="#0090A3"/>
+    <text x="56" y="37" text-anchor="middle" class="t-mono" fill="#FFFFFF">SAFE</text>
+    <text x="108" y="37" class="t-h2" fill="#0090A3">Processed Automatically</text>
+    <text x="18" y="72" class="t-body">Cites verified Mexican catalog #s</text>
+    <text x="18" y="94" class="t-body">→ Sent to Step 3 Extraction</text>
+  </g>
+
+  <!-- LANE 2: DOUBTFUL -->
+  <g transform="translate(1236, 192)">
+    <rect x="0" y="0" width="358" height="112" rx="2" fill="#FFFBF0" stroke="#B27400" stroke-width="1.5"/>
+    <rect x="18" y="18" width="112" height="28" rx="2" fill="#B27400"/>
+    <text x="74" y="37" text-anchor="middle" class="t-mono" fill="#FFFFFF">DOUBTFUL</text>
+    <text x="142" y="37" class="t-h2" fill="#7A4F00">Human Review</text>
+    <text x="18" y="72" class="t-body">Ambiguous repository or OCR noise</text>
+    <text x="18" y="94" class="t-body">→ Checked manually before ingestion</text>
+  </g>
+
+  <!-- LANE 3: DISCARD -->
+  <g transform="translate(1236, 328)">
+    <rect x="0" y="0" width="358" height="112" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+    <rect x="18" y="18" width="104" height="28" rx="2" fill="#B91C1C"/>
+    <text x="70" y="37" text-anchor="middle" class="t-mono" fill="#FFFFFF">DISCARD</text>
+    <text x="134" y="37" class="t-h2" fill="#991B1B">Skipped Forever</text>
+    <text x="18" y="72" class="t-body">No cataloged physical specimens</text>
+    <text x="18" y="94" class="t-body">→ Saves LLM cost &amp; prevents noise</text>
+  </g>
+
+  <!-- Aronnax Viewfinder Corner Marks -->
+  <g id="aronnax-corners" fill="none" stroke="#18181B" stroke-width="2">
+    <path d="M1 19 V1 H19"/>
+    <path d="M1601 1 H1619 V19"/>
+    <path d="M1 481 V499 H19"/>
+    <path d="M1601 499 H1619 V481"/>
+  </g>
+</svg>

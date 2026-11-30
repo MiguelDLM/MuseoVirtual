@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1620" height="530" viewBox="0 0 1620 530" role="img" aria-label="Darwin Core Mapping and DwCA Package Architecture">
+  <defs>
+    <style>
+      .t-h1   { font: 800 20px 'Montserrat', system-ui, sans-serif; fill: #18181B; }
+      .t-h2   { font: 700 15.5px 'Montserrat', system-ui, sans-serif; fill: #18181B; }
+      .t-body { font: 500 14px 'Inter', 'Segoe UI', system-ui, sans-serif; fill: #2B2B2B; }
+      .t-mono { font: 700 13px 'Roboto Mono', ui-monospace, monospace; }
+      .t-tag  { font: 800 11.5px 'Roboto Mono', ui-monospace, monospace; letter-spacing: 0.06em; }
+    </style>
+    
+    <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#0090A3"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1620" height="530" rx="2" fill="#F8F9FA"/>
+
+  <!-- LEFT: SPECIFY 7 -> DARWIN CORE MAPPING -->
+  <g>
+    <rect x="26" y="26" width="664" height="478" rx="2" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1.2"/>
+    <path d="M26 26 h664 v68 h-664 z" fill="#18181B"/>
+  </g>
+  <text x="52" y="54" class="t-tag" fill="#00E5FF">DARWIN CORE (DWC) STANDARD VOCABULARY</text>
+  <text x="52" y="80" class="t-h1" style="fill:#FFFFFF;">Specify 7 Fields → Global Standard Terms</text>
+
+  <!-- 6 Clean Mapping Rows -->
+  <g transform="translate(48, 118)">
+    <!-- Row 1 -->
+    <rect x="0" y="0" width="236" height="48" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/>
+    <text x="16" y="30" class="t-h2" style="font-size:14.5px;">Institutional Catalog #</text>
+    <line x1="244" y1="24" x2="300" y2="24" stroke="#0090A3" stroke-width="1.5" marker-end="url(#arrT)"/>
+    <rect x="310" y="0" width="310" height="48" rx="2" fill="#F0FAFC" stroke="#00B8CC"/>
+    <text x="328" y="30" class="t-mono" fill="#0090A3">otherCatalogNumbers</text>
+
+    <!-- Row 2 -->
+    <rect x="0" y="60" width="236" height="48" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/>
+    <text x="16" y="90" class="t-h2" style="font-size:14.5px;">Current Taxon</text>
+    <line x1="244" y1="84" x2="300" y2="84" stroke="#0090A3" stroke-width="1.5" marker-end="url(#arrT)"/>
+    <rect x="310" y="60" width="310" height="48" rx="2" fill="#F0FAFC" stroke="#00B8CC"/>
+    <text x="328" y="90" class="t-mono" fill="#0090A3">scientificName</text>
+
+    <!-- Row 3 -->
+    <rect x="0" y="120" width="236" height="48" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/>
+    <text x="16" y="150" class="t-h2" style="font-size:14.5px;">Geologic Age</text>
+    <line x1="244" y1="144" x2="300" y2="144" stroke="#0090A3" stroke-width="1.5" marker-end="url(#arrT)"/>
+    <rect x="310" y="120" width="310" height="48" rx="2" fill="#F0FAFC" stroke="#00B8CC"/>
+    <text x="328" y="150" class="t-mono" fill="#0090A3">earliestEpochOrLowestSeries</text>
+
+    <!-- Row 4 -->
+    <rect x="0" y="180" width="236" height="48" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/>
+    <text x="16" y="210" class="t-h2" style="font-size:14.5px;">Formation</text>
+    <line x1="244" y1="204" x2="300" y2="204" stroke="#0090A3" stroke-width="1.5" marker-end="url(#arrT)"/>
+    <rect x="310" y="180" width="310" height="48" rx="2" fill="#F0FAFC" stroke="#00B8CC"/>
+    <text x="328" y="210" class="t-mono" fill="#0090A3">lithostratigraphicTerms</text>
+
+    <!-- Row 5 -->
+    <rect x="0" y="240" width="236" height="48" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/>
+    <text x="16" y="270" class="t-h2" style="font-size:14.5px;">Horizon / Locality</text>
+    <line x1="244" y1="264" x2="300" y2="264" stroke="#0090A3" stroke-width="1.5" marker-end="url(#arrT)"/>
+    <rect x="310" y="240" width="310" height="48" rx="2" fill="#F0FAFC" stroke="#00B8CC"/>
+    <text x="328" y="270" class="t-mono" fill="#0090A3">verbatimLocality</text>
+
+    <!-- Row 6 -->
+    <rect x="0" y="300" width="236" height="48" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/>
+    <text x="16" y="330" class="t-h2" style="font-size:14.5px;">Cited Papers</text>
+    <line x1="244" y1="324" x2="300" y2="324" stroke="#0090A3" stroke-width="1.5" marker-end="url(#arrT)"/>
+    <rect x="310" y="300" width="310" height="48" rx="2" fill="#F0FAFC" stroke="#00B8CC"/>
+    <text x="328" y="330" class="t-mono" fill="#0090A3">associatedReferences</text>
+  </g>
+
+  <!-- ARROW FROM MAPPING TO DWCA ZIP -->
+  <line x1="698" y1="265" x2="762" y2="265" stroke="#0090A3" stroke-width="4" marker-end="url(#arrT)"/>
+
+  <!-- CENTER: DWCA ZIP PACKAGE -->
+  <g transform="translate(774, 88)">
+    <rect x="0" y="0" width="340" height="354" rx="2" fill="#FFFBF0" stroke="#B27400" stroke-width="1.5"/>
+    <rect x="20" y="20" width="300" height="66" rx="2" fill="#B27400"/>
+    <text x="170" y="47" text-anchor="middle" class="t-tag" fill="#FFE08A">NATIVE SPECIFY 7 EXPORT</text>
+    <text x="170" y="72" text-anchor="middle" class="t-h1" style="fill:#FFFFFF;">DwCA (.zip)</text>
+
+    <!-- 3 files inside ZIP -->
+    <g transform="translate(24, 108)">
+      <rect x="0" y="0" width="292" height="62" rx="2" fill="#FFFFFF" stroke="#FFB703" stroke-width="1.5"/>
+      <text x="18" y="27" class="t-mono" fill="#7A4F00">occurrence.txt</text>
+      <text x="18" y="48" class="t-body" style="font-size:13px;">Standardized specimen table</text>
+
+      <rect x="0" y="76" width="292" height="62" rx="2" fill="#FFFFFF" stroke="#FFB703" stroke-width="1.5"/>
+      <text x="18" y="103" class="t-mono" fill="#7A4F00">meta.xml</text>
+      <text x="18" y="124" class="t-body" style="font-size:13px;">Darwin Core column schema</text>
+
+      <rect x="0" y="152" width="292" height="62" rx="2" fill="#FFFFFF" stroke="#FFB703" stroke-width="1.5"/>
+      <text x="18" y="179" class="t-mono" fill="#7A4F00">eml.xml</text>
+      <text x="18" y="200" class="t-body" style="font-size:13px;">Dataset citation, license &amp; credits</text>
+    </g>
+  </g>
+
+  <!-- DUAL OUTPUT ARROWS -->
+  <path d="M1114 210 H1164 V156 H1202" fill="none" stroke="#0090A3" stroke-width="3.2" marker-end="url(#arrT)"/>
+  <path d="M1114 320 H1164 V374 H1202" fill="none" stroke="#0090A3" stroke-width="3.2" marker-end="url(#arrT)"/>
+
+  <!-- RIGHT: TWO MAJOR PAYOFFS -->
+  <g transform="translate(1214, 54)">
+    <!-- Output 1: Paleo-Mex Web Portal -->
+    <rect x="0" y="0" width="380" height="196" rx="2" fill="#FFFFFF" stroke="#0090A3" stroke-width="1.5"/>
+    <path d="M0 0 h380 v62 h-380 z" fill="#0090A3"/>
+    <text x="24" y="40" class="t-h1" style="font-size:18px; fill:#FFFFFF;">1 · Paleo-Mex Web Portal</text>
+    <text x="24" y="96" class="t-body">• Real-time faceted search</text>
+    <text x="24" y="124" class="t-body">• Interactive distribution map</text>
+    <text x="24" y="152" class="t-body">• Formatted citations + DOIs</text>
+    <text x="24" y="180" class="t-body">• One-click CSV export</text>
+
+    <!-- Output 2: GBIF Ready -->
+    <rect x="0" y="226" width="380" height="196" rx="2" fill="#FFFFFF" stroke="#4C9C2E" stroke-width="1.5"/>
+    <path d="M0 226 h380 v62 h-380 z" fill="#4C9C2E"/>
+    <text x="24" y="266" class="t-h1" style="font-size:18px; fill:#FFFFFF;">2 · Immediately GBIF-Ready</text>
+    <text x="24" y="322" class="t-body">• Zero spreadsheet reformatting</text>
+    <text x="24" y="350" class="t-body">• Direct IPT publication support</text>
+    <text x="24" y="378" class="t-body">• Global museum interoperability</text>
+    <text x="24" y="406" class="t-body">• FAIR scientific open data</text>
+  </g>
+
+  <!-- Aronnax Viewfinder Corner Marks -->
+  <g id="aronnax-corners" fill="none" stroke="#18181B" stroke-width="2">
+    <path d="M1 19 V1 H19"/>
+    <path d="M1601 1 H1619 V19"/>
+    <path d="M1 511 V529 H19"/>
+    <path d="M1601 529 H1619 V511"/>
+  </g>
+</svg>

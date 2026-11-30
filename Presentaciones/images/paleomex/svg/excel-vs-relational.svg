@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1620 560" class="ar-svg" role="img" aria-label="Flat spreadsheets versus relational MariaDB architecture">
+  <defs>
+    <marker id="er-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#0090A3"/></marker>
+    <pattern id="er-grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#D8D8D8"/></pattern>
+  </defs>
+  <rect x="0" y="0" width="1620" height="560" fill="#F8F9FA"/>
+  <rect x="0" y="0" width="1620" height="560" fill="url(#er-grid)"/>
+  <!-- LEFT: FLAT SPREADSHEET -->
+  <rect x="26" y="24" width="750" height="512" rx="2" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1"/>
+  <rect x="26" y="24" width="750" height="3" fill="#B27400"/>
+  <line x1="26" y1="88" x2="776" y2="88" stroke="#D8D8D8" stroke-width="1"/>
+  <text x="52" y="52" class="svg-mono" font-size="11" fill="#B27400">// FLAT TABLE (EXCEL / CSV)</text>
+  <text x="52" y="76" class="svg-head" font-size="20" fill="#1A1A1A">Breaks Down as Collections Grow</text>
+  <!-- Flat table snippet -->
+  <g transform="translate(52, 108)">
+    <rect x="0" y="0" width="698" height="34" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+    <text x="16" y="21" class="svg-mono" font-size="12" fill="#2B2B2B">Catalog#</text>
+    <text x="132" y="21" class="svg-mono" font-size="12" fill="#2B2B2B">Taxon</text>
+    <text x="304" y="21" class="svg-mono" font-size="12" fill="#2B2B2B">Age / Locality</text>
+    <text x="506" y="21" class="svg-mono" font-size="12" fill="#2B2B2B">References</text>
+    <rect x="0" y="34" width="698" height="42" fill="#FFFFFF" stroke="#D8D8D8"/>
+    <text x="16" y="60" class="svg-mono" font-size="12" fill="#1A1A1A">IGM-4903</text>
+    <text x="132" y="60" class="svg-mono" font-size="12" fill="#B91C1C" text-decoration="line-through">OldGenus sp.</text>
+    <text x="304" y="60" class="svg-mono" font-size="12" fill="#B27400">"Miocene, Late"</text>
+    <text x="506" y="60" class="svg-mono" font-size="12" fill="#5C5C5C">Smith84; Perez02...</text>
+    <rect x="0" y="76" width="698" height="42" fill="#F8F9FA" stroke="#D8D8D8"/>
+    <text x="16" y="102" class="svg-mono" font-size="12" fill="#B91C1C">IGM-4903</text>
+    <text x="132" y="102" class="svg-mono" font-size="12" fill="#1A1A1A">NewGenus sp.</text>
+    <text x="304" y="102" class="svg-mono" font-size="12" fill="#B27400">"Late Miocene"</text>
+    <text x="506" y="102" class="svg-mono" font-size="12" fill="#B91C1C">DUPLICATE ROW</text>
+    <rect x="0" y="118" width="698" height="42" fill="#FFFFFF" stroke="#D8D8D8"/>
+    <text x="16" y="144" class="svg-mono" font-size="12" fill="#5C5C5C">IGCU-120?</text>
+    <text x="132" y="144" class="svg-mono" font-size="12" fill="#1A1A1A">Equus sp.</text>
+    <text x="304" y="144" class="svg-mono" font-size="12" fill="#B27400">"late miocene "</text>
+    <text x="506" y="144" class="svg-mono" font-size="12" fill="#5C5C5C">see notes col...</text>
+  </g>
+  <!-- Pain points -->
+  <g transform="translate(52, 304)" class="svg-body" font-size="14">
+    <text x="0" y="16" class="svg-mono" fill="#B27400">[✕]</text><text x="38" y="16" fill="#1A1A1A" font-weight="600">Taxonomy updates:</text><text x="196" y="16" fill="#5C5C5C">Edit hundreds of rows; history lost</text>
+    <text x="0" y="58" class="svg-mono" fill="#B27400">[✕]</text><text x="38" y="58" fill="#1A1A1A" font-weight="600">Multi-paper citations:</text><text x="218" y="58" fill="#5C5C5C">Semicolon strings or duplicated rows</text>
+    <text x="0" y="100" class="svg-mono" fill="#B27400">[✕]</text><text x="38" y="100" fill="#1A1A1A" font-weight="600">Locality typos:</text><text x="160" y="100" fill="#5C5C5C">Creates phantom ages &amp; localities</text>
+    <text x="0" y="142" class="svg-mono" fill="#B27400">[✕]</text><text x="38" y="142" fill="#1A1A1A" font-weight="600">Recataloging:</text><text x="160" y="142" fill="#5C5C5C">Legacy IDs buried in free-text notes</text>
+    <text x="0" y="184" class="svg-mono" fill="#B27400">[✕]</text><text x="38" y="184" fill="#1A1A1A" font-weight="600">Multi-user conflicts:</text><text x="206" y="184" class="svg-mono" font-size="12.5" fill="#B27400">catalog_FINAL_v3_OK.xlsx</text>
+  </g>
+  <!-- Center VS marker -->
+  <rect x="786" y="256" width="48" height="48" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+  <text x="810" y="286" text-anchor="middle" class="svg-mono" font-size="15" font-weight="700" fill="#0090A3">VS</text>
+  <!-- RIGHT: RELATIONAL DATABASE -->
+  <rect x="844" y="24" width="750" height="512" rx="2" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1"/>
+  <rect x="844" y="24" width="750" height="3" fill="#0090A3"/>
+  <line x1="844" y1="88" x2="1594" y2="88" stroke="#D8D8D8" stroke-width="1"/>
+  <text x="870" y="52" class="svg-mono" font-size="11" fill="#0090A3">// RELATIONAL SCHEMA (MARIADB)</text>
+  <text x="870" y="76" class="svg-head" font-size="20" fill="#1A1A1A">Normalized, Auditable &amp; Scalable</text>
+  <!-- Relational schematic -->
+  <g transform="translate(868, 108)">
+    <line x1="350" y1="92" x2="188" y2="42" stroke="#0090A3" stroke-width="1.5" marker-end="url(#er-arr)"/>
+    <line x1="350" y1="92" x2="512" y2="42" stroke="#0090A3" stroke-width="1.5" marker-end="url(#er-arr)"/>
+    <line x1="350" y1="92" x2="188" y2="144" stroke="#0090A3" stroke-width="1.5" marker-end="url(#er-arr)"/>
+    <line x1="350" y1="92" x2="512" y2="144" stroke="#0090A3" stroke-width="1.5" marker-end="url(#er-arr)"/>
+    <rect x="256" y="60" width="188" height="64" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+    <rect x="256" y="60" width="188" height="3" fill="#0090A3"/>
+    <text x="350" y="88" text-anchor="middle" class="svg-mono" font-size="13" font-weight="700" fill="#0090A3">collectionobject</text>
+    <text x="350" y="109" text-anchor="middle" class="svg-body" font-size="12" fill="#2B2B2B">1 Physical Specimen</text>
+    <rect x="0" y="4" width="184" height="68" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/>
+    <text x="92" y="28" text-anchor="middle" class="svg-mono" font-size="12" font-weight="700" fill="#0090A3">taxon + det</text>
+    <text x="92" y="47" text-anchor="middle" class="svg-body" font-size="11.5" fill="#5C5C5C">Update once · full</text>
+    <text x="92" y="62" text-anchor="middle" class="svg-body" font-size="11.5" fill="#5C5C5C">history preserved</text>
+    <rect x="516" y="4" width="184" height="68" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/>
+    <text x="608" y="28" text-anchor="middle" class="svg-mono" font-size="12" font-weight="700" fill="#0090A3">citation (1:N)</text>
+    <text x="608" y="47" text-anchor="middle" class="svg-body" font-size="11.5" fill="#5C5C5C">Link N papers &amp;</text>
+    <text x="608" y="62" text-anchor="middle" class="svg-body" font-size="11.5" fill="#5C5C5C">IsFigured flags</text>
+    <rect x="0" y="112" width="184" height="68" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/>
+    <text x="92" y="136" text-anchor="middle" class="svg-mono" font-size="12" font-weight="700" fill="#B27400">otheridentifier</text>
+    <text x="92" y="155" text-anchor="middle" class="svg-body" font-size="11.5" fill="#5C5C5C">IGM, IGCU, CPC</text>
+    <text x="92" y="170" text-anchor="middle" class="svg-body" font-size="11.5" fill="#5C5C5C">institutional lineage</text>
+    <rect x="516" y="112" width="184" height="68" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/>
+    <text x="608" y="136" text-anchor="middle" class="svg-mono" font-size="12" font-weight="700" fill="#1A1A1A">paleocontext</text>
+    <text x="608" y="155" text-anchor="middle" class="svg-body" font-size="11.5" fill="#5C5C5C">Controlled age,</text>
+    <text x="608" y="170" text-anchor="middle" class="svg-body" font-size="11.5" fill="#5C5C5C">formation &amp; geo</text>
+  </g>
+  <!-- Benefits -->
+  <g transform="translate(870, 324)" class="svg-body" font-size="14">
+    <text x="0" y="16" class="svg-mono" fill="#0090A3">[✓]</text><text x="38" y="16" fill="#1A1A1A" font-weight="600">Single source of truth:</text><text x="218" y="16" fill="#5C5C5C">Edit taxon once → all specimens update</text>
+    <text x="0" y="60" class="svg-mono" fill="#0090A3">[✓]</text><text x="38" y="60" fill="#1A1A1A" font-weight="600">Rich 1:N relations:</text><text x="190" y="60" fill="#5C5C5C">Multiple papers, determinations &amp; IDs</text>
+    <text x="0" y="104" class="svg-mono" fill="#0090A3">[✓]</text><text x="38" y="104" fill="#1A1A1A" font-weight="600">Controlled trees:</text><text x="178" y="104" fill="#5C5C5C">Chronostratigraphy, litho &amp; geography</text>
+    <text x="0" y="148" class="svg-mono" fill="#0090A3">[✓]</text><text x="38" y="148" fill="#1A1A1A" font-weight="600">Concurrent curation:</text><text x="206" y="148" fill="#5C5C5C">Permissions, transactions &amp; audit logs</text>
+  </g>
+  <g fill="none" stroke="#1A1A1A" stroke-width="1.5"><path d="M1 17 V1 H17"/><path d="M1603 1 H1619 V17"/><path d="M1 543 V559 H17"/><path d="M1603 559 H1619 V543"/></g>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1620 480" class="ar-svg" role="img" aria-label="Three-layer hybrid curation architecture with human edit lock">
+  <defs>
+    <marker id="hc-arrD" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#18181B"/></marker>
+    <marker id="hc-arrC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#0090A3"/></marker>
+    <pattern id="hc-grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#D8D8D8"/></pattern>
+  </defs>
+  <rect x="0" y="0" width="1620" height="480" fill="#F8F9FA"/>
+  <rect x="0" y="0" width="1620" height="480" fill="url(#hc-grid)"/>
+  <!-- Layer 1 -->
+  <g transform="translate(26, 24)">
+    <rect x="0" y="0" width="484" height="346" rx="2" fill="#FFFFFF" stroke="#A0A0A0"/>
+    <rect x="0" y="0" width="484" height="3" fill="#1A1A1A"/>
+    <line x1="0" y1="68" x2="484" y2="68" stroke="#D8D8D8"/>
+    <text x="24" y="28" class="svg-mono" font-size="11" fill="#5C5C5C">// LAYER 01 · INGESTION</text>
+    <text x="24" y="54" class="svg-head" font-size="19" fill="#1A1A1A">Specify 7 Relational Load</text>
+    <g transform="translate(24, 88)">
+      <rect x="0" y="0" width="436" height="52" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/><rect x="0" y="0" width="3" height="52" fill="#0090A3"/>
+      <text x="18" y="31" class="svg-head" font-size="15" fill="#1A1A1A">Vertebrate Paleontology</text>
+      <rect x="364" y="14" width="56" height="24" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/><text x="392" y="30" text-anchor="middle" class="svg-mono" font-size="11.5" fill="#0090A3">PMV</text>
+      <rect x="0" y="64" width="436" height="52" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/><rect x="0" y="64" width="3" height="52" fill="#B27400"/>
+      <text x="18" y="95" class="svg-head" font-size="15" fill="#1A1A1A">Invertebrate Paleontology</text>
+      <rect x="364" y="78" width="56" height="24" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/><text x="392" y="94" text-anchor="middle" class="svg-mono" font-size="11.5" fill="#B27400">PMI</text>
+      <rect x="0" y="128" width="436" height="52" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/><rect x="0" y="128" width="3" height="52" fill="#1A1A1A"/>
+      <text x="18" y="159" class="svg-head" font-size="15" fill="#1A1A1A">Paleobotany &amp; Microfossils</text>
+      <rect x="364" y="142" width="56" height="24" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/><text x="392" y="158" text-anchor="middle" class="svg-mono" font-size="11.5" fill="#2B2B2B">PMB</text>
+    </g>
+    <text x="24" y="304" class="svg-body" font-size="13.5" fill="#5C5C5C">Normalized tables: specimens, determinations,</text>
+    <text x="24" y="325" class="svg-body" font-size="13.5" fill="#5C5C5C">citations, institutions, researchers &amp; theses.</text>
+  </g>
+  <line x1="514" y1="197" x2="554" y2="197" stroke="#18181B" stroke-width="1.6" marker-end="url(#hc-arrD)"/>
+  <!-- Layer 2 -->
+  <g transform="translate(564, 24)">
+    <rect x="0" y="0" width="492" height="346" rx="2" fill="#FFFFFF" stroke="#0090A3"/>
+    <rect x="0" y="0" width="492" height="3" fill="#0090A3"/>
+    <line x1="0" y1="68" x2="492" y2="68" stroke="#D8D8D8"/>
+    <text x="24" y="28" class="svg-mono" font-size="11" fill="#0090A3">// LAYER 02 · AUTOMATED AUDIT</text>
+    <text x="24" y="54" class="svg-head" font-size="19" fill="#1A1A1A">Conseil MCP + External APIs</text>
+    <g transform="translate(24, 88)">
+      <rect x="0" y="0" width="444" height="52" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/>
+      <text x="16" y="22" class="svg-head" font-size="14" fill="#1A1A1A">Taxonomy Authorities</text>
+      <text x="16" y="42" class="svg-mono" font-size="11.5" fill="#0090A3">GBIF · PBDB · Catalogue of Life · WoRMS</text>
+      <rect x="0" y="62" width="444" height="52" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/>
+      <text x="16" y="84" class="svg-head" font-size="14" fill="#1A1A1A">Extinct vs. Extant (Is fossil)</text>
+      <text x="16" y="104" class="svg-body" font-size="12.5" fill="#5C5C5C">Validated via PBDB (<tspan font-style="italic">Equus</tspan>, <tspan font-style="italic">Odocoileus</tspan>)</text>
+      <rect x="0" y="124" width="444" height="52" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/>
+      <text x="16" y="146" class="svg-head" font-size="14" fill="#1A1A1A">Stratigraphy &amp; Geography</text>
+      <text x="16" y="166" class="svg-mono" font-size="11.5" fill="#B27400">Macrostrat · Nominatim OSM · DEM</text>
+      <rect x="0" y="186" width="444" height="50" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/>
+      <text x="16" y="207" class="svg-head" font-size="14" fill="#1A1A1A">Bibliography &amp; DOIs</text>
+      <text x="16" y="226" class="svg-mono" font-size="11.5" fill="#1A1A1A">Zotero · Crossref · OpenAlex</text>
+    </g>
+  </g>
+  <line x1="1060" y1="197" x2="1100" y2="197" stroke="#0090A3" stroke-width="1.6" marker-end="url(#hc-arrC)"/>
+  <!-- Layer 3 -->
+  <g transform="translate(1110, 24)">
+    <rect x="0" y="0" width="484" height="346" rx="2" fill="#FFFFFF" stroke="#B27400"/>
+    <rect x="0" y="0" width="484" height="3" fill="#B27400"/>
+    <line x1="0" y1="68" x2="484" y2="68" stroke="#D8D8D8"/>
+    <text x="24" y="28" class="svg-mono" font-size="11" fill="#B27400">// LAYER 03 · HUMAN AUTHORITY</text>
+    <text x="24" y="54" class="svg-head" font-size="19" fill="#1A1A1A">Expert Paleontologist Review</text>
+    <g transform="translate(24, 88)">
+      <rect x="0" y="0" width="436" height="94" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/>
+      <text x="18" y="28" class="svg-head" font-size="15" fill="#1A1A1A">Direct Review in Specify 7</text>
+      <text x="18" y="53" class="svg-body" font-size="13.5" fill="#5C5C5C">Curators resolve ambiguous determinations,</text>
+      <text x="18" y="75" class="svg-body" font-size="13.5" fill="#5C5C5C">stratigraphic horizons &amp; duplicate agents.</text>
+      <rect x="0" y="112" width="436" height="124" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+      <rect x="0" y="112" width="4" height="124" fill="#B27400"/>
+      <g transform="translate(26, 146)">
+        <rect x="6" y="22" width="36" height="30" rx="2" fill="none" stroke="#B27400" stroke-width="2.2"/>
+        <path d="M13 22 V14 A11 11 0 0 1 35 14 V22" fill="none" stroke="#B27400" stroke-width="2.2"/>
+        <circle cx="24" cy="37" r="3" fill="#B27400"/>
+      </g>
+      <text x="86" y="144" class="svg-mono" font-size="10.5" fill="#B27400">// FIELD-LEVEL MIRROR</text>
+      <text x="86" y="172" class="svg-head" font-size="16" fill="#1A1A1A">Human Edit Lock</text>
+      <text x="86" y="196" class="svg-body" font-size="13" fill="#5C5C5C">Once a curator edits any field,</text>
+      <text x="86" y="216" class="svg-mono" font-size="12" font-weight="700" fill="#0090A3">automation NEVER overwrites it.</text>
+    </g>
+  </g>
+  <!-- Bottom bar -->
+  <rect x="26" y="392" width="1568" height="64" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+  <rect x="26" y="392" width="4" height="64" fill="#0090A3"/>
+  <text x="810" y="430" text-anchor="middle" class="svg-body" font-size="16.5" fill="#2B2B2B"><tspan class="svg-mono" font-size="15" font-weight="700" fill="#0090A3">HUMAN-IN-THE-LOOP // </tspan>Automation handles scale &amp; API cross-checking — paleontologists retain absolute scientific authority.</text>
+  <g fill="none" stroke="#1A1A1A" stroke-width="1.5"><path d="M1 17 V1 H17"/><path d="M1603 1 H1619 V17"/><path d="M1 463 V479 H17"/><path d="M1603 479 H1619 V463"/></g>
+</svg>

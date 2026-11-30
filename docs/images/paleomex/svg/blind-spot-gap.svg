@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-label="The Blind Spot Between Global Fossil Occurrence Databases and Physical Specimens">
+  <defs>
+    <style>
+      .t-title { font: 700 20px 'Montserrat', system-ui, sans-serif; fill: #18181B; }
+      .t-sub   { font: 600 14px 'Inter', 'Segoe UI', system-ui, sans-serif; fill: #5C5C5C; }
+      .t-body  { font: 500 14.5px 'Inter', 'Segoe UI', system-ui, sans-serif; fill: #2B2B2B; }
+      .t-pill  { font: 700 13px 'Inter', 'Segoe UI', system-ui, sans-serif; }
+      .t-mono  { font: 700 13.5px 'Roboto Mono', ui-monospace, monospace; }
+      .t-badge { font: 800 12px 'Roboto Mono', ui-monospace, monospace; letter-spacing: 0.06em; }
+    </style>
+    
+    
+    
+  </defs>
+
+  <!-- Subtle canvas background -->
+  <rect x="0" y="0" width="960" height="520" rx="2" fill="#F8F9FA"/>
+
+  <!-- LEFT CARD: Global Occurrence Record -->
+  <g>
+    <rect x="30" y="38" width="350" height="390" rx="2" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1.5"/>
+    <path d="M30 38 h350 v68 h-350 z" fill="#18181B"/>
+  </g>
+  <text x="54" y="72" class="t-badge" fill="#00E5FF">WHAT GLOBAL DATABASES KNOW</text>
+  <text x="54" y="96" class="t-title" style="fill:#FFFFFF; font-size:21px;">Occurrence Record (PBDB)</text>
+
+  <!-- Mini Map / Stratigraphy Visual -->
+  <rect x="52" y="128" width="306" height="106" rx="2" fill="#F0FAFC" stroke="#5CF0FF" stroke-width="1.5"/>
+  <!-- Stylized Mexico outline / pin -->
+  <g transform="translate(74, 144)">
+    <rect x="0" y="0" width="96" height="74" rx="2" fill="#DFF6FA"/>
+    <path d="M18 22 C28 18, 42 26, 52 38 C60 48, 72 52, 80 48 C78 58, 66 64, 52 58 C38 52, 26 38, 18 22 Z" fill="#0090A3" opacity="0.28"/>
+    <circle cx="56" cy="44" r="6" fill="#BA421F"/>
+    <circle cx="56" cy="44" r="11" fill="none" stroke="#BA421F" stroke-width="1.25" opacity="0.5"/>
+    <text x="48" y="68" text-anchor="middle" class="t-badge" fill="#0090A3" style="font-size:10px;">OAXACA, MX</text>
+  </g>
+  <g transform="translate(184, 148)">
+    <text x="0" y="14" class="t-badge" fill="#0090A3">TAXON</text>
+    <text x="0" y="32" class="t-body" style="font-style:italic; font-weight:700; fill:#18181B;">Equus sp. / Ammonite</text>
+    <text x="0" y="54" class="t-badge" fill="#0090A3">AGE · REF</text>
+    <text x="0" y="70" class="t-body" style="font-size:13px;">Pleistocene · Paper (1984)</text>
+  </g>
+
+  <!-- Checkmarks -->
+  <g transform="translate(54, 258)">
+    <circle cx="11" cy="11" r="11" fill="#DFF6FA"/>
+    <path d="M6.5 11.5 L9.8 14.5 L15.8 8" fill="none" stroke="#0090A3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="32" y="16" class="t-body">Taxon occurred in formation</text>
+  </g>
+  <g transform="translate(54, 294)">
+    <circle cx="11" cy="11" r="11" fill="#DFF6FA"/>
+    <path d="M6.5 11.5 L9.8 14.5 L15.8 8" fill="none" stroke="#0090A3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="32" y="16" class="t-body">Geologic age &amp; region logged</text>
+  </g>
+  <g transform="translate(54, 330)">
+    <circle cx="11" cy="11" r="11" fill="#FEE2E2"/>
+    <path d="M7.5 7.5 L14.5 14.5 M14.5 7.5 L7.5 14.5" fill="none" stroke="#B91C1C" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="32" y="16" class="t-body" style="fill:#991B1B; font-weight:700;">No catalog # or repository</text>
+  </g>
+  <g transform="translate(54, 366)">
+    <circle cx="11" cy="11" r="11" fill="#FEE2E2"/>
+    <path d="M7.5 7.5 L14.5 14.5 M14.5 7.5 L7.5 14.5" fill="none" stroke="#B91C1C" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="32" y="16" class="t-body" style="fill:#991B1B; font-weight:700;">Cannot locate or request loan</text>
+  </g>
+
+  <!-- CENTER: BROKEN BRIDGE / BLIND SPOT -->
+  <g transform="translate(384, 154)">
+    <!-- Dashed broken lines -->
+    <line x1="6" y1="80" x2="64" y2="80" stroke="#B91C1C" stroke-width="3.5" stroke-dasharray="7 6"/>
+    <line x1="128" y1="80" x2="186" y2="80" stroke="#B91C1C" stroke-width="3.5" stroke-dasharray="7 6"/>
+    <!-- Big question circle -->
+    <circle cx="96" cy="80" r="38" fill="#FEF2F2" stroke="#DC2626" stroke-width="3"/>
+    <text x="96" y="93" text-anchor="middle" style="font:800 38px 'Inter', sans-serif; fill:#B91C1C;">?</text>
+    <rect x="22" y="132" width="148" height="30" rx="2" fill="#FEE2E2"/>
+    <text x="96" y="152" text-anchor="middle" class="t-badge" fill="#991B1B">THE BLIND SPOT</text>
+    <text x="96" y="182" text-anchor="middle" class="t-sub" style="font-size:12.5px;">Decades of PDFs,</text>
+    <text x="96" y="199" text-anchor="middle" class="t-sub" style="font-size:12.5px;">bulletins &amp; theses</text>
+  </g>
+
+  <!-- RIGHT CARD: Physical Specimen Reality -->
+  <g>
+    <rect x="576" y="38" width="354" height="390" rx="2" fill="#FFFBF0" stroke="#FFB703" stroke-width="1.2"/>
+    <path d="M576 38 h354 v68 h-354 z" fill="#B27400"/>
+  </g>
+  <text x="600" y="72" class="t-badge" fill="#FFE08A">WHERE IS THE PHYSICAL FOSSIL?</text>
+  <text x="600" y="96" class="t-title" style="fill:#FFFFFF; font-size:21px;">Museum Drawer &amp; Catalog #</text>
+
+  <!-- Museum cabinet drawer illustration -->
+  <g transform="translate(600, 126)">
+    <rect x="0" y="0" width="306" height="128" rx="2" fill="#FFFFFF" stroke="#FFB703" stroke-width="1.5"/>
+    <!-- 3 drawer compartments -->
+    <rect x="14" y="14" width="132" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/>
+    <text x="80" y="33" text-anchor="middle" class="t-mono" fill="#18181B">IGM-4903?</text>
+    <text x="80" y="49" text-anchor="middle" class="t-sub" style="font-size:11px;">UNAM · Mexico City</text>
+
+    <rect x="160" y="14" width="132" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/>
+    <text x="226" y="33" text-anchor="middle" class="t-mono" fill="#18181B">DP-INAH?</text>
+    <text x="226" y="49" text-anchor="middle" class="t-sub" style="font-size:11px;">Federal Repo</text>
+
+    <rect x="14" y="68" width="132" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/>
+    <text x="80" y="87" text-anchor="middle" class="t-mono" fill="#18181B">CPC · IHNFG?</text>
+    <text x="80" y="103" text-anchor="middle" class="t-sub" style="font-size:11px;">State Museums</text>
+
+    <rect x="160" y="68" width="132" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/>
+    <text x="226" y="87" text-anchor="middle" class="t-mono" fill="#18181B">UMPE · ERNO?</text>
+    <text x="226" y="103" text-anchor="middle" class="t-sub" style="font-size:11px;">Regional Univs</text>
+  </g>
+
+  <!-- Legacy ID warning -->
+  <rect x="600" y="272" width="306" height="58" rx="2" fill="#FFFFFF" stroke="#FFB703" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="618" y="297" class="t-badge" fill="#B27400">LEGACY RE-CATALOGING</text>
+  <text x="618" y="317" class="t-body" style="font-size:13.5px;">Still under old <tspan class="t-mono" fill="#BA421F">IGCU</tspan> number?</text>
+
+  <!-- Scattered PDFs icon row -->
+  <g transform="translate(600, 348)">
+    <rect x="0" y="0" width="88" height="56" rx="2" fill="#FFFFFF" stroke="#A0A0A0"/>
+    <text x="44" y="26" text-anchor="middle" class="t-badge" fill="#5C5C5C">PDF</text>
+    <text x="44" y="44" text-anchor="middle" class="t-sub" style="font-size:11px;">Journals</text>
+
+    <rect x="108" y="0" width="88" height="56" rx="2" fill="#FFFFFF" stroke="#A0A0A0"/>
+    <text x="152" y="26" text-anchor="middle" class="t-badge" fill="#5C5C5C">THESIS</text>
+    <text x="152" y="44" text-anchor="middle" class="t-sub" style="font-size:11px;">TESIUNAM</text>
+
+    <rect x="216" y="0" width="90" height="56" rx="2" fill="#FFFFFF" stroke="#A0A0A0"/>
+    <text x="261" y="26" text-anchor="middle" class="t-badge" fill="#5C5C5C">CATALOG</text>
+    <text x="261" y="44" text-anchor="middle" class="t-sub" style="font-size:11px;">1980s Print</text>
+  </g>
+
+  <!-- BOTTOM BRIDGE BANNER -->
+  <rect x="30" y="450" width="900" height="52" rx="2" fill="#0090A3"/>
+  <text x="480" y="482" text-anchor="middle" style="font:700 16px 'Inter', sans-serif; fill:#FFFFFF;">
+    Paleo-Mex bridges this gap: reuniting published literature with institutional catalog numbers
+  </text>
+
+  <!-- Aronnax Viewfinder Corner Marks -->
+  <g id="aronnax-corners" fill="none" stroke="#18181B" stroke-width="2">
+    <path d="M1 19 V1 H19"/>
+    <path d="M941 1 H959 V19"/>
+    <path d="M1 501 V519 H19"/>
+    <path d="M941 519 H959 V501"/>
+  </g>
+</svg>

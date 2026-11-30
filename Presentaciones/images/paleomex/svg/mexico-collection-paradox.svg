@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1560 510" class="ar-svg" role="img" aria-label="43 registered Mexican paleontological collections: 1 online vs 42 offline">
+  <defs>
+    <pattern id="mp-grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#D8D8D8"/></pattern>
+  </defs>
+  <rect x="0" y="0" width="1560" height="510" fill="#F8F9FA"/>
+  <rect x="0" y="0" width="1560" height="510" fill="url(#mp-grid)"/>
+  <rect x="28" y="24" width="760" height="462" rx="2" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1"/>
+  <line x1="28" y1="88" x2="788" y2="88" stroke="#D8D8D8" stroke-width="1"/>
+  <text x="56" y="50" class="svg-mono" font-size="11" fill="#0090A3">// VISIBILITY AUDIT · 43 REGISTERED COLLECTIONS</text>
+  <text x="56" y="75" class="svg-head" font-size="21" fill="#1A1A1A">Mexican Paleontological Collections</text>
+  <g transform="translate(56, 104)">
+    <rect x="0" y="0" width="224" height="74" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+    <rect x="0" y="0" width="4" height="74" fill="#0090A3"/>
+    <text x="22" y="48" class="svg-mono" font-size="36" font-weight="700" fill="#0090A3">01</text>
+    <text x="82" y="32" class="svg-head" font-size="15" fill="#1A1A1A">Online Catalog</text>
+    <text x="82" y="53" class="svg-mono" font-size="10.5" fill="#5C5C5C">UNAM · IGM (UNIPALEO)</text>
+    <rect x="240" y="0" width="456" height="74" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <rect x="240" y="0" width="4" height="74" fill="#B27400"/>
+    <text x="262" y="48" class="svg-mono" font-size="36" font-weight="700" fill="#B27400">42</text>
+    <text x="328" y="32" class="svg-head" font-size="15" fill="#1A1A1A">Not Searchable Online</text>
+    <text x="328" y="53" class="svg-body" font-size="13" fill="#5C5C5C">Federal institutes, state museums &amp; regional universities</text>
+  </g>
+  <g transform="translate(56, 196)">
+    <rect x="0" y="0" width="72" height="44" rx="2" fill="#0090A3"/>
+    <text x="36.0" y="26" text-anchor="middle" class="svg-mono" font-size="11.5" font-weight="700" fill="#FFFFFF">IGM</text>
+    <rect x="78" y="0" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="114.0" y="25.5" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">CPC</text>
+    <rect x="156" y="0" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="192.0" y="25.5" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">IHNFG</text>
+    <rect x="234" y="0" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="270.0" y="25.5" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">UMPE</text>
+    <rect x="312" y="0" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="348.0" y="25.5" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">UAHMP</text>
+    <rect x="390" y="0" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="426.0" y="25.5" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">IGCU</text>
+    <rect x="468" y="0" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="504.0" y="25.5" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">FCMP</text>
+    <rect x="546" y="0" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="582.0" y="25.5" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">MPGJ</text>
+    <rect x="624" y="0" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="660.0" y="25.5" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">MUZ</text>
+    <rect x="0" y="51" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="36.0" y="76.5" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">ERNO</text>
+    <rect x="78" y="51" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="114.0" y="76.5" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">CRINAH</text>
+    <rect x="156" y="51" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="192.0" y="76.5" text-anchor="middle" class="svg-mono" font-size="9.2" fill="#2B2B2B">CRINAHP</text>
+    <rect x="234" y="51" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="270.0" y="76.5" text-anchor="middle" class="svg-mono" font-size="9.2" fill="#2B2B2B">IPN-PAL</text>
+    <rect x="312" y="51" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="348.0" y="76.5" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">FCT</text>
+    <rect x="390" y="51" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="426.0" y="76.5" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">BPM</text>
+    <rect x="468" y="51" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="504.0" y="76.5" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">CNMA</text>
+    <rect x="546" y="51" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="582.0" y="76.5" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">IHNE</text>
+    <rect x="624" y="51" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="660.0" y="76.5" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">CFNL</text>
+    <rect x="0" y="102" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="36.0" y="127.5" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">CNCR</text>
+    <rect x="78" y="102" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="114.0" y="127.5" text-anchor="middle" class="svg-mono" font-size="9.2" fill="#2B2B2B">CP-UMSNH</text>
+    <rect x="156" y="102" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="192.0" y="127.5" text-anchor="middle" class="svg-mono" font-size="9.2" fill="#2B2B2B">DP-INAH</text>
+    <rect x="234" y="102" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="270.0" y="127.5" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">ESIA</text>
+    <rect x="312" y="102" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="348.0" y="127.5" text-anchor="middle" class="svg-mono" font-size="9.2" fill="#2B2B2B">FCBUANL</text>
+    <rect x="390" y="102" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="426.0" y="127.5" text-anchor="middle" class="svg-mono" font-size="9.2" fill="#2B2B2B">FCM-UABC</text>
+    <rect x="468" y="102" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="504.0" y="127.5" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">MP-SJR</text>
+    <rect x="546" y="102" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="582.0" y="127.5" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">MPG</text>
+    <rect x="624" y="102" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="660.0" y="127.5" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">UAA</text>
+    <rect x="0" y="153" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="36.0" y="178.5" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">UACH-P</text>
+    <rect x="78" y="153" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="114.0" y="178.5" text-anchor="middle" class="svg-mono" font-size="9.2" fill="#2B2B2B">UADY-LPB</text>
+    <rect x="156" y="153" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="192.0" y="178.5" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">UASLP</text>
+    <rect x="234" y="153" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="270.0" y="178.5" text-anchor="middle" class="svg-mono" font-size="9.2" fill="#2B2B2B">MPL (?)</text>
+    <rect x="312" y="153" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="348.0" y="178.5" text-anchor="middle" class="svg-mono" font-size="8.2" fill="#2B2B2B">MHN-UABCS</text>
+    <rect x="390" y="153" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="426.0" y="178.5" text-anchor="middle" class="svg-mono" font-size="9.2" fill="#2B2B2B">MRAHBCS</text>
+    <rect x="468" y="153" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="504.0" y="178.5" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">MACH</text>
+    <rect x="546" y="153" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="582.0" y="178.5" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">MALM</text>
+    <rect x="624" y="153" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="660.0" y="178.5" text-anchor="middle" class="svg-mono" font-size="9.2" fill="#2B2B2B">MG-ITCM</text>
+    <rect x="0" y="204" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="36.0" y="229.5" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">BENC</text>
+    <rect x="78" y="204" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="114.0" y="229.5" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">SECCP</text>
+    <rect x="156" y="204" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="192.0" y="229.5" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">CNIN</text>
+    <rect x="234" y="204" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="270.0" y="229.5" text-anchor="middle" class="svg-mono" font-size="9.2" fill="#2B2B2B">CNAR-IBH</text>
+    <rect x="312" y="204" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="348.0" y="229.5" text-anchor="middle" class="svg-mono" font-size="8.2" fill="#2B2B2B">ICML-UNAM</text>
+    <rect x="390" y="204" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="426.0" y="229.5" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#2B2B2B">UAGRO</text>
+    <rect x="468" y="204" width="72" height="44" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <text x="504.0" y="229.5" text-anchor="middle" class="svg-mono" font-size="8.2" fill="#2B2B2B">CPAL-UAEM</text>
+    <rect x="546" y="204" width="150" height="44" rx="2" fill="#FFFFFF" stroke="#B27400" stroke-width="1.2"/>
+    <text x="621.0" y="230" text-anchor="middle" class="svg-mono" font-size="11" font-weight="700" fill="#B27400">98% OFFLINE</text>
+  </g>
+  <rect x="816" y="24" width="716" height="462" rx="2" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1"/>
+  <line x1="816" y1="88" x2="1532" y2="88" stroke="#D8D8D8" stroke-width="1"/>
+  <text x="846" y="50" class="svg-mono" font-size="11" fill="#B27400">// ROOT CAUSES</text>
+  <text x="846" y="75" class="svg-head" font-size="21" fill="#1A1A1A">Why Collections Stay Offline</text>
+  <g transform="translate(846, 112)">
+    <rect x="0" y="0" width="656" height="106" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <rect x="0" y="0" width="4" height="106" fill="#B27400"/>
+    <rect x="24" y="25" width="56" height="56" rx="2" fill="#FFFFFF" stroke="#B27400" stroke-width="1"/>
+    <path d="M52 37 L66 42 V53 C66 62 60 68 52 72 C44 68 38 62 38 53 V42 Z" fill="none" stroke="#B27400" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M46 53 L50 57 L58 48" fill="none" stroke="#B27400" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="100" y="38" class="svg-head" font-size="17" fill="#1A1A1A">01 · Protecting Fossil Sites from Looting</text>
+    <text x="100" y="64" class="svg-body" font-size="14.5" fill="#5C5C5C">Publishing exact GPS coordinates puts fragile outcrops</text>
+    <text x="100" y="85" class="svg-body" font-size="14.5" fill="#5C5C5C">at risk of looting and illegal fossil collecting.</text>
+  </g>
+  <g transform="translate(846, 236)">
+    <rect x="0" y="0" width="656" height="106" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <rect x="0" y="0" width="4" height="106" fill="#1A1A1A"/>
+    <rect x="24" y="25" width="56" height="56" rx="2" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1"/>
+    <rect x="38" y="39" width="28" height="11" rx="1" fill="none" stroke="#1A1A1A" stroke-width="1.8"/>
+    <rect x="38" y="55" width="28" height="11" rx="1" fill="none" stroke="#1A1A1A" stroke-width="1.8"/>
+    <circle cx="44" cy="44.5" r="1.8" fill="#B27400"/><circle cx="44" cy="60.5" r="1.8" fill="#B27400"/>
+    <text x="100" y="38" class="svg-head" font-size="17" fill="#1A1A1A">02 · Limited IT Support &amp; Funding</text>
+    <text x="100" y="64" class="svg-body" font-size="14.5" fill="#5C5C5C">Most regional collections lack dedicated web servers,</text>
+    <text x="100" y="85" class="svg-body" font-size="14.5" fill="#5C5C5C">permanent IT teams, or digitization budgets.</text>
+  </g>
+  <g transform="translate(846, 360)">
+    <rect x="0" y="0" width="656" height="106" rx="2" fill="#F8F9FA" stroke="#A0A0A0" stroke-width="1"/>
+    <rect x="0" y="0" width="4" height="106" fill="#1A1A1A"/>
+    <rect x="24" y="25" width="56" height="56" rx="2" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="1"/>
+    <rect x="39" y="37" width="26" height="32" rx="1" fill="none" stroke="#1A1A1A" stroke-width="1.8"/>
+    <line x1="39" y1="47" x2="65" y2="47" stroke="#1A1A1A" stroke-width="1.5"/>
+    <line x1="39" y1="57" x2="65" y2="57" stroke="#1A1A1A" stroke-width="1.5"/>
+    <line x1="49" y1="47" x2="49" y2="69" stroke="#1A1A1A" stroke-width="1.5"/>
+    <text x="100" y="38" class="svg-head" font-size="17" fill="#1A1A1A">03 · Isolated Local Catalogs</text>
+    <text x="100" y="64" class="svg-body" font-size="14.5" fill="#5C5C5C">Records live in local Excel spreadsheets, Word files,</text>
+    <text x="100" y="85" class="svg-body" font-size="14.5" fill="#5C5C5C">or handwritten museum ledger books.</text>
+  </g>
+  <g fill="none" stroke="#1A1A1A" stroke-width="1.5"><path d="M1 17 V1 H17"/><path d="M1543 1 H1559 V17"/><path d="M1 493 V509 H17"/><path d="M1543 509 H1559 V493"/></g>
+</svg>

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1620 530" class="ar-svg" role="img" aria-label="Three data modeling patterns for Mexican paleontology in Specify 7">
+  <defs>
+    <marker id="mm-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#0090A3"/></marker>
+    <marker id="mm-arrD" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#18181B"/></marker>
+    <pattern id="mm-grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#D8D8D8"/></pattern>
+  </defs>
+  <rect x="0" y="0" width="1620" height="530" fill="#F8F9FA"/>
+  <rect x="0" y="0" width="1620" height="530" fill="url(#mm-grid)"/>
+  <!-- PANEL 1 -->
+  <rect x="26" y="24" width="504" height="482" rx="2" fill="#FFFFFF" stroke="#A0A0A0"/>
+  <rect x="26" y="24" width="504" height="3" fill="#0090A3"/>
+  <line x1="26" y1="92" x2="530" y2="92" stroke="#D8D8D8"/>
+  <text x="52" y="52" class="svg-mono" font-size="11" fill="#0090A3">// 01 · ZERO ID COLLISIONS</text>
+  <text x="52" y="78" class="svg-head" font-size="19" fill="#1A1A1A">Multi-Institution Catalog IDs</text>
+  <g transform="translate(54, 118)">
+    <rect x="92" y="0" width="264" height="64" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+    <text x="224" y="24" text-anchor="middle" class="svg-mono" font-size="10" fill="#0090A3">INTERNAL UNIQUE KEY</text>
+    <text x="224" y="49" text-anchor="middle" class="svg-mono" font-size="17" font-weight="700" fill="#1A1A1A">PMV-004903</text>
+    <path d="M168 64 V92 H96 V114" fill="none" stroke="#0090A3" stroke-width="1.5" marker-end="url(#mm-arr)"/>
+    <path d="M280 64 V92 H352 V114" fill="none" stroke="#0090A3" stroke-width="1.5" marker-end="url(#mm-arr)"/>
+    <rect x="0" y="120" width="198" height="96" rx="2" fill="#F8F9FA" stroke="#0090A3"/>
+    <text x="99" y="146" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#0090A3">ALTCATALOGNUMBER</text>
+    <text x="99" y="176" text-anchor="middle" class="svg-mono" font-size="16" font-weight="700" fill="#1A1A1A">IGM-4903</text>
+    <text x="99" y="200" text-anchor="middle" class="svg-mono" font-size="11" fill="#5C5C5C">CPC-1234 · UMPE-712</text>
+    <rect x="250" y="120" width="198" height="96" rx="2" fill="#F8F9FA" stroke="#B27400"/>
+    <text x="349" y="146" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#B27400">OTHERIDENTIFIER</text>
+    <text x="349" y="176" text-anchor="middle" class="svg-mono" font-size="16" font-weight="700" fill="#1A1A1A">IGCU-120</text>
+    <text x="349" y="200" text-anchor="middle" class="svg-body" font-size="12" fill="#5C5C5C">Legacy &amp; Repo History</text>
+    <rect x="0" y="242" width="448" height="114" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/>
+    <rect x="0" y="242" width="3" height="114" fill="#0090A3"/>
+    <text x="18" y="272" class="svg-head" font-size="15" fill="#1A1A1A">43 repositories, 1 unified catalog</text>
+    <text x="18" y="298" class="svg-body" font-size="13.5" fill="#5C5C5C">Internal keys prevent collisions across</text>
+    <text x="18" y="319" class="svg-body" font-size="13.5" fill="#5C5C5C">institutions while preserving every real</text>
+    <text x="18" y="340" class="svg-body" font-size="13.5" fill="#5C5C5C">and historical institutional catalog code.</text>
+  </g>
+  <!-- PANEL 2 -->
+  <rect x="558" y="24" width="504" height="482" rx="2" fill="#FFFFFF" stroke="#A0A0A0"/>
+  <rect x="558" y="24" width="504" height="3" fill="#B27400"/>
+  <line x1="558" y1="92" x2="1062" y2="92" stroke="#D8D8D8"/>
+  <text x="584" y="52" class="svg-mono" font-size="11" fill="#B27400">// 02 · BIOSTRATIGRAPHIC PRECISION</text>
+  <text x="584" y="78" class="svg-head" font-size="19" fill="#1A1A1A">Distinct Stratigraphic Horizons</text>
+  <g transform="translate(586, 118)">
+    <text x="0" y="12" class="svg-mono" font-size="11" fill="#5C5C5C">LOCALITY: CFE / JESUS BONES (OAXACA)</text>
+    <!-- Clean monochrome geological log column -->
+    <g transform="translate(0, 26)">
+      <rect x="0" y="0" width="448" height="52" fill="#FFFFFF" stroke="#A0A0A0"/>
+      <rect x="0" y="0" width="4" height="52" fill="#B27400"/>
+      <rect x="16" y="13" width="54" height="26" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+      <text x="43" y="31" text-anchor="middle" class="svg-mono" font-size="12" font-weight="700" fill="#B27400">N19</text>
+      <text x="86" y="31" class="svg-body" font-size="14" font-weight="600" fill="#1A1A1A">Upper horizon · Younger assemblage</text>
+      <rect x="0" y="52" width="448" height="24" fill="#F8F9FA" stroke="#D8D8D8" stroke-dasharray="4 3"/>
+      <text x="224" y="68" text-anchor="middle" class="svg-mono" font-size="10.5" fill="#5C5C5C">— unfossiliferous tuff / sandstone —</text>
+      <rect x="0" y="76" width="448" height="52" fill="#FFFFFF" stroke="#A0A0A0"/>
+      <rect x="0" y="76" width="4" height="52" fill="#B27400"/>
+      <rect x="16" y="89" width="54" height="26" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+      <text x="43" y="107" text-anchor="middle" class="svg-mono" font-size="12" font-weight="700" fill="#B27400">N3</text>
+      <text x="86" y="107" class="svg-body" font-size="14" font-weight="600" fill="#1A1A1A">Middle horizon · Distinct level</text>
+      <rect x="0" y="128" width="448" height="52" fill="#FFFFFF" stroke="#A0A0A0"/>
+      <rect x="0" y="128" width="4" height="52" fill="#1A1A1A"/>
+      <rect x="16" y="141" width="54" height="26" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+      <text x="43" y="159" text-anchor="middle" class="svg-mono" font-size="12" font-weight="700" fill="#2B2B2B">N1</text>
+      <text x="86" y="159" class="svg-body" font-size="14" font-weight="600" fill="#1A1A1A">Basal horizon · Oldest assemblage</text>
+    </g>
+    <rect x="0" y="242" width="448" height="114" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/>
+    <rect x="0" y="242" width="3" height="114" fill="#B27400"/>
+    <text x="18" y="272" class="svg-head" font-size="15" fill="#1A1A1A">Never lost by blind locality merging</text>
+    <text x="18" y="298" class="svg-body" font-size="13.5" fill="#5C5C5C">Shared site names keep exact horizon</text>
+    <text x="18" y="319" class="svg-body" font-size="13.5" fill="#5C5C5C">codes explicitly in <tspan class="svg-mono" font-size="12.5" fill="#1A1A1A">localitydetail</tspan></text>
+    <text x="18" y="340" class="svg-body" font-size="13.5" fill="#5C5C5C">preserving biostratigraphic resolution.</text>
+  </g>
+  <!-- PANEL 3 -->
+  <rect x="1090" y="24" width="504" height="482" rx="2" fill="#FFFFFF" stroke="#A0A0A0"/>
+  <rect x="1090" y="24" width="504" height="3" fill="#1A1A1A"/>
+  <line x1="1090" y1="92" x2="1594" y2="92" stroke="#D8D8D8"/>
+  <text x="1116" y="52" class="svg-mono" font-size="11" fill="#5C5C5C">// 03 · ZERO DUPLICATE PEOPLE</text>
+  <text x="1116" y="78" class="svg-head" font-size="19" fill="#1A1A1A">Researchers &amp; Thesis Lineage</text>
+  <g transform="translate(1118, 118)">
+    <rect x="46" y="0" width="356" height="64" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+    <rect x="60" y="14" width="36" height="36" rx="2" fill="#0090A3"/>
+    <text x="78" y="38" text-anchor="middle" class="svg-mono" font-size="15" font-weight="700" fill="#1A1A1A">01</text>
+    <text x="112" y="29" class="svg-head" font-size="14" fill="#1A1A1A">Blanca E. Buitrón Sánchez</text>
+    <text x="112" y="48" class="svg-mono" font-size="11" fill="#5C5C5C">agent · 0 duplicates</text>
+    <path d="M150 64 V92 H104 V110" fill="none" stroke="#18181B" stroke-width="1.5" marker-end="url(#mm-arrD)"/>
+    <path d="M298 64 V92 H344 V110" fill="none" stroke="#18181B" stroke-width="1.5" marker-end="url(#mm-arrD)"/>
+    <rect x="10" y="114" width="188" height="42" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/>
+    <text x="104" y="140" text-anchor="middle" class="svg-mono" font-size="12" font-weight="600" fill="#1A1A1A">74 DIRECTED (ADVISOR)</text>
+    <rect x="250" y="114" width="188" height="42" rx="2" fill="#F8F9FA" stroke="#0090A3"/>
+    <text x="344" y="140" text-anchor="middle" class="svg-mono" font-size="12" font-weight="600" fill="#0090A3">01 AUTHORED (STUDENT)</text>
+    <path d="M104 156 V174 H224 V186" fill="none" stroke="#18181B" stroke-width="1.4" marker-end="url(#mm-arrD)"/>
+    <path d="M344 156 V174 H224 V186" fill="none" stroke="#18181B" stroke-width="1.4"/>
+    <rect x="44" y="190" width="360" height="38" rx="2" fill="#FFFFFF" stroke="#18181B"/>
+    <text x="224" y="214" text-anchor="middle" class="svg-mono" font-size="12" fill="#1A1A1A">referencework (Thesis) → Citations</text>
+    <rect x="0" y="242" width="448" height="114" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/>
+    <rect x="0" y="242" width="3" height="114" fill="#1A1A1A"/>
+    <text x="18" y="272" class="svg-head" font-size="15" fill="#1A1A1A">Academic graph + specimen citations</text>
+    <text x="18" y="298" class="svg-body" font-size="13.5" fill="#5C5C5C">Advisor vs. student roles live inside</text>
+    <text x="18" y="319" class="svg-body" font-size="13.5" fill="#5C5C5C"><tspan class="svg-mono" font-size="12.5" fill="#1A1A1A">author.remarks</tspan> — mapping mentorship</text>
+    <text x="18" y="340" class="svg-body" font-size="13.5" fill="#5C5C5C">and linking theses directly to fossils.</text>
+  </g>
+  <g fill="none" stroke="#1A1A1A" stroke-width="1.5"><path d="M1 17 V1 H17"/><path d="M1603 1 H1619 V17"/><path d="M1 513 V529 H17"/><path d="M1603 529 H1619 V513"/></g>
+</svg>

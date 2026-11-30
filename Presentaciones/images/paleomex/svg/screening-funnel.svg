@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1620 490" class="ar-svg" role="img" aria-label="NotebookLM collection discovery and deterministic Python regex anti-hallucination funnel">
+  <defs>
+    <marker id="sf-arrD" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#18181B"/></marker>
+    <marker id="sf-arrC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#0090A3"/></marker>
+    <marker id="sf-arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#B27400"/></marker>
+    <marker id="sf-arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#B91C1C"/></marker>
+    <pattern id="sf-grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#D8D8D8"/></pattern>
+  </defs>
+  <rect x="0" y="0" width="1620" height="490" fill="#F8F9FA"/>
+  <rect x="0" y="0" width="1620" height="490" fill="url(#sf-grid)"/>
+  <!-- Stage 1: Cached PDFs -->
+  <g transform="translate(26, 126)">
+    <rect x="0" y="0" width="218" height="236" rx="2" fill="#FFFFFF" stroke="#A0A0A0"/>
+    <rect x="74" y="28" width="68" height="82" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/>
+    <rect x="64" y="38" width="68" height="82" rx="2" fill="#FFFFFF" stroke="#18181B" stroke-width="1.4"/>
+    <line x1="78" y1="62" x2="118" y2="62" stroke="#A0A0A0" stroke-width="2"/>
+    <line x1="78" y1="76" x2="118" y2="76" stroke="#A0A0A0" stroke-width="2"/>
+    <line x1="78" y1="90" x2="106" y2="90" stroke="#0090A3" stroke-width="2"/>
+    <text x="109" y="156" text-anchor="middle" class="svg-head" font-size="17" fill="#1A1A1A">Cached PDFs</text>
+    <text x="109" y="182" text-anchor="middle" class="svg-body" font-size="13.5" fill="#5C5C5C">Journals, books</text>
+    <text x="109" y="202" text-anchor="middle" class="svg-body" font-size="13.5" fill="#5C5C5C">&amp; Mexican theses</text>
+  </g>
+  <line x1="248" y1="244" x2="292" y2="244" stroke="#18181B" stroke-width="1.6" marker-end="url(#sf-arrD)"/>
+  <!-- Stage 2A: NotebookLM -->
+  <g transform="translate(302, 46)">
+    <rect x="0" y="0" width="388" height="396" rx="2" fill="#FFFFFF" stroke="#A0A0A0"/>
+    <rect x="0" y="0" width="388" height="3" fill="#1A1A1A"/>
+    <line x1="0" y1="70" x2="388" y2="70" stroke="#D8D8D8"/>
+    <text x="24" y="30" class="svg-mono" font-size="11" fill="#5C5C5C">// STEP 2A · DISCOVERY</text>
+    <text x="24" y="56" class="svg-head" font-size="18.5" fill="#1A1A1A">NotebookLM Acronym Map</text>
+    <text x="24" y="102" class="svg-body" font-size="14" fill="#5C5C5C">Scans harvested notebooks to discover</text>
+    <text x="24" y="124" class="svg-body" font-size="14" fill="#5C5C5C">every Mexican collection &amp; legacy code:</text>
+    <g transform="translate(24, 146)">
+      <rect x="0" y="0" width="76" height="34" rx="2" fill="#F8F9FA" stroke="#0090A3"/><text x="38" y="22" text-anchor="middle" class="svg-mono" font-size="12" font-weight="700" fill="#0090A3">IGM</text>
+      <rect x="86" y="0" width="84" height="34" rx="2" fill="#F8F9FA" stroke="#B27400"/><text x="128" y="22" text-anchor="middle" class="svg-mono" font-size="12" font-weight="700" fill="#B27400">IGCU</text>
+      <rect x="180" y="0" width="110" height="34" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/><text x="235" y="22" text-anchor="middle" class="svg-mono" font-size="12" fill="#1A1A1A">DP-INAH</text>
+      <rect x="0" y="44" width="76" height="34" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/><text x="38" y="66" text-anchor="middle" class="svg-mono" font-size="12" fill="#2B2B2B">CPC</text>
+      <rect x="86" y="44" width="90" height="34" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/><text x="131" y="66" text-anchor="middle" class="svg-mono" font-size="12" fill="#2B2B2B">IHNFG</text>
+      <rect x="186" y="44" width="86" height="34" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/><text x="229" y="66" text-anchor="middle" class="svg-mono" font-size="12" fill="#2B2B2B">UMPE</text>
+      <rect x="0" y="88" width="82" height="34" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/><text x="41" y="110" text-anchor="middle" class="svg-mono" font-size="12" fill="#2B2B2B">FCMP</text>
+      <rect x="92" y="88" width="82" height="34" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/><text x="133" y="110" text-anchor="middle" class="svg-mono" font-size="12" fill="#2B2B2B">ERNO</text>
+      <rect x="184" y="88" width="136" height="34" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/><text x="252" y="110" text-anchor="middle" class="svg-mono" font-size="12" fill="#2B2B2B">MHN-UABCS</text>
+    </g>
+    <rect x="24" y="298" width="340" height="72" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+    <rect x="24" y="298" width="4" height="72" fill="#0090A3"/>
+    <text x="48" y="346" class="svg-mono" font-size="36" font-weight="700" fill="#0090A3">43</text>
+    <text x="114" y="328" class="svg-head" font-size="15.5" fill="#1A1A1A">National Directory</text>
+    <text x="114" y="350" class="svg-body" font-size="12.5" fill="#5C5C5C">Mapped paleontological collections</text>
+  </g>
+  <line x1="694" y1="244" x2="738" y2="244" stroke="#18181B" stroke-width="1.6" marker-end="url(#sf-arrD)"/>
+  <!-- Stage 2B: Deterministic Regex Oracle -->
+  <g transform="translate(748, 46)">
+    <rect x="0" y="0" width="398" height="396" rx="2" fill="#FFFFFF" stroke="#0090A3" stroke-width="1.2"/>
+    <rect x="0" y="0" width="398" height="3" fill="#0090A3"/>
+    <line x1="0" y1="70" x2="398" y2="70" stroke="#D8D8D8"/>
+    <text x="24" y="30" class="svg-mono" font-size="11" fill="#0090A3">// STEP 2B · ANTI-HALLUCINATION SHIELD</text>
+    <text x="24" y="56" class="svg-head" font-size="18.5" fill="#1A1A1A">Automated PDF Text Check</text>
+    <text x="24" y="102" class="svg-body" font-size="14" fill="#5C5C5C">Deterministically scans literal PDF text</text>
+    <text x="24" y="124" class="svg-body" font-size="14" fill="#5C5C5C">before any LLM touches extraction:</text>
+    <rect x="24" y="144" width="350" height="114" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+    <text x="42" y="172" class="svg-mono" font-size="10.5" fill="#0090A3">// OCR-TOLERANT MATCHING</text>
+    <text x="42" y="200" class="svg-mono" font-size="13" fill="#1A1A1A">IGM-4903 · 1GM 4903 · I G M</text>
+    <text x="42" y="224" class="svg-mono" font-size="12" fill="#B27400">Literal PDF ground-truth list</text>
+    <text x="42" y="246" class="svg-mono" font-size="11.5" fill="#5C5C5C">No match in PDF → unverified [✕]</text>
+    <rect x="24" y="278" width="350" height="92" rx="2" fill="#F8F9FA" stroke="#A0A0A0"/>
+    <rect x="24" y="278" width="4" height="92" fill="#B27400"/>
+    <text x="42" y="305" class="svg-mono" font-size="10.5" fill="#B27400">// ANTI-HALLUCINATION RULE</text>
+    <text x="42" y="330" class="svg-body" font-size="13.5" font-weight="600" fill="#1A1A1A">AI never decides which fossils exist —</text>
+    <text x="42" y="351" class="svg-body" font-size="13.5" font-weight="600" fill="#1A1A1A">only what the PDF says about them.</text>
+  </g>
+  <!-- 3 Output Lanes -->
+  <path d="M1146 164 H1190 V106 H1226" fill="none" stroke="#0090A3" stroke-width="1.8" marker-end="url(#sf-arrC)"/>
+  <line x1="1146" y1="244" x2="1226" y2="244" stroke="#B27400" stroke-width="1.8" marker-end="url(#sf-arrA)"/>
+  <path d="M1146 324 H1190 V382 H1226" fill="none" stroke="#B91C1C" stroke-width="1.8" marker-end="url(#sf-arrR)"/>
+  <g transform="translate(1236, 48)">
+    <rect x="0" y="0" width="358" height="114" rx="2" fill="#FFFFFF" stroke="#0090A3"/>
+    <rect x="0" y="0" width="4" height="114" fill="#0090A3"/>
+    <rect x="20" y="18" width="66" height="24" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/><text x="53" y="34" text-anchor="middle" class="svg-mono" font-size="11.5" font-weight="700" fill="#0090A3">SAFE</text>
+    <text x="98" y="35" class="svg-head" font-size="15.5" fill="#1A1A1A">Processed Automatically</text>
+    <text x="20" y="70" class="svg-body" font-size="13.5" fill="#5C5C5C">Cites verified Mexican catalog #s</text>
+    <text x="20" y="92" class="svg-mono" font-size="12" fill="#0090A3">→ Sent to Step 3 Extraction</text>
+  </g>
+  <g transform="translate(1236, 186)">
+    <rect x="0" y="0" width="358" height="114" rx="2" fill="#FFFFFF" stroke="#B27400"/>
+    <rect x="0" y="0" width="4" height="114" fill="#B27400"/>
+    <rect x="20" y="18" width="96" height="24" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/><text x="68" y="34" text-anchor="middle" class="svg-mono" font-size="11.5" font-weight="700" fill="#B27400">DOUBTFUL</text>
+    <text x="128" y="35" class="svg-head" font-size="15.5" fill="#1A1A1A">Human Review</text>
+    <text x="20" y="70" class="svg-body" font-size="13.5" fill="#5C5C5C">Ambiguous repository or OCR noise</text>
+    <text x="20" y="92" class="svg-mono" font-size="12" fill="#B27400">→ Verified manually first</text>
+  </g>
+  <g transform="translate(1236, 324)">
+    <rect x="0" y="0" width="358" height="114" rx="2" fill="#FFFFFF" stroke="#A0A0A0"/>
+    <rect x="0" y="0" width="4" height="114" fill="#B91C1C"/>
+    <rect x="20" y="18" width="88" height="24" rx="2" fill="#F8F9FA" stroke="#B91C1C"/><text x="64" y="34" text-anchor="middle" class="svg-mono" font-size="11.5" font-weight="700" fill="#B91C1C">DISCARD</text>
+    <text x="120" y="35" class="svg-head" font-size="15.5" fill="#1A1A1A">Skipped Forever</text>
+    <text x="20" y="70" class="svg-body" font-size="13.5" fill="#5C5C5C">No cataloged physical specimens</text>
+    <text x="20" y="92" class="svg-mono" font-size="12" fill="#5C5C5C">→ Saves cost &amp; blocks noise</text>
+  </g>
+  <g fill="none" stroke="#1A1A1A" stroke-width="1.5"><path d="M1 17 V1 H17"/><path d="M1603 1 H1619 V17"/><path d="M1 473 V489 H17"/><path d="M1603 489 H1619 V473"/></g>
+</svg>

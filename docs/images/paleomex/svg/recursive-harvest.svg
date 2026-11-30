@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="640" viewBox="0 0 820 640" role="img" aria-label="Recursive Literature and Thesis Harvesting Loop">
+  <defs>
+    <style>
+      .t-h    { font: 800 18px 'Montserrat', system-ui, sans-serif; }
+      .t-sub  { font: 500 13.5px 'Inter', 'Segoe UI', system-ui, sans-serif; fill: #5C5C5C; }
+      .t-tag  { font: 800 11px 'Roboto Mono', ui-monospace, monospace; letter-spacing: 0.06em; }
+    </style>
+    
+    <marker id="arrN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#18181B"/>
+    </marker>
+    <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#B27400"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="820" height="640" rx="2" fill="#F8F9FA"/>
+
+  <!-- Subtle recursive loop halo -->
+  <circle cx="410" cy="390" r="218" fill="#FFFBF0" stroke="#FFB703" stroke-width="1.25" stroke-dasharray="10 7"/>
+  <rect x="292" y="592" width="236" height="30" rx="2" fill="#B27400"/>
+  <text x="410" y="612" text-anchor="middle" class="t-tag" fill="#FFFFFF">RECURSIVE COMMUNITY DISCOVERY</text>
+
+  <!-- TOP SEED: Mexican Journals -->
+  <g transform="translate(220, 24)">
+    <rect x="0" y="0" width="380" height="84" rx="2" fill="#18181B"/>
+    <text x="190" y="30" text-anchor="middle" class="t-tag" fill="#00E5FF">SEED HARVEST</text>
+    <text x="190" y="58" text-anchor="middle" class="t-h" style="fill:#FFFFFF;">Mexican Paleo &amp; Geo Journals</text>
+  </g>
+  <line x1="410" y1="108" x2="410" y2="152" stroke="#18181B" stroke-width="3" marker-end="url(#arrN)"/>
+
+  <!-- HUB: ZOTERO -->
+  <g transform="translate(200, 160)">
+    <rect x="0" y="0" width="420" height="106" rx="2" fill="#FFFFFF" stroke="#CC2936" stroke-width="1.5"/>
+    <rect x="16" y="14" width="110" height="24" rx="2" fill="#FEE2E2"/>
+    <text x="71" y="30" text-anchor="middle" class="t-tag" fill="#B91C1C">CENTRAL HUB</text>
+    <text x="210" y="64" text-anchor="middle" class="t-h" style="font-size:22px; fill:#18181B;">Zotero Bibliography</text>
+    <text x="210" y="88" text-anchor="middle" class="t-sub">Deduplicated by SHA-256 · DOI · Title</text>
+  </g>
+
+  <!-- Arrow down to Author Extraction -->
+  <line x1="410" y1="266" x2="410" y2="314" stroke="#18181B" stroke-width="3" marker-end="url(#arrN)"/>
+
+  <!-- MIDDLE: AUTHOR & ADVISOR EXTRACTION -->
+  <g transform="translate(230, 322)">
+    <rect x="0" y="0" width="360" height="82" rx="2" fill="#F0FAFC" stroke="#0090A3" stroke-width="1.25"/>
+    <text x="180" y="33" text-anchor="middle" class="t-h" fill="#0090A3">Extract Authors &amp; Advisors</text>
+    <text x="180" y="59" text-anchor="middle" class="t-sub">Co-authors · Students · Thesis Directors</text>
+  </g>
+
+  <!-- Dual branches down -->
+  <path d="M320 404 V434 H195 V462" fill="none" stroke="#18181B" stroke-width="2.8" marker-end="url(#arrN)"/>
+  <path d="M500 404 V434 H625 V462" fill="none" stroke="#18181B" stroke-width="2.8" marker-end="url(#arrN)"/>
+
+  <!-- BOTTOM-LEFT: OpenAlex / Crossref / Unpaywall -->
+  <g transform="translate(46, 470)">
+    <rect x="0" y="0" width="304" height="96" rx="2" fill="#FFFFFF" stroke="#18181B" stroke-width="1.2"/>
+    <text x="152" y="30" text-anchor="middle" class="t-tag" fill="#0090A3">INTERNATIONAL &amp; REGIONAL PAPERS</text>
+    <text x="152" y="56" text-anchor="middle" class="t-h" fill="#18181B">Author Output Harvest</text>
+    <text x="152" y="79" text-anchor="middle" class="t-sub">OpenAlex · Crossref · Unpaywall</text>
+  </g>
+
+  <!-- BOTTOM-RIGHT: TESIUNAM & Institutional Repos -->
+  <g transform="translate(470, 470)">
+    <rect x="0" y="0" width="304" height="96" rx="2" fill="#FFFFFF" stroke="#18181B" stroke-width="1.2"/>
+    <text x="152" y="30" text-anchor="middle" class="t-tag" fill="#B27400">UNPUBLISHED GREY LITERATURE</text>
+    <text x="152" y="56" text-anchor="middle" class="t-h" fill="#18181B">Batch Thesis Scripts</text>
+    <text x="152" y="79" text-anchor="middle" class="t-sub">UNAM / TESIUNAM &amp; Univ. Repos</text>
+  </g>
+
+  <!-- RECURSIVE RETURN ARROWS BACK TO ZOTERO -->
+  <path d="M90 470 C40 360, 54 220, 192 212" fill="none" stroke="#B27400" stroke-width="3.5" marker-end="url(#arrA)"/>
+  <path d="M730 470 C780 360, 766 220, 628 212" fill="none" stroke="#B27400" stroke-width="3.5" marker-end="url(#arrA)"/>
+
+  <rect x="24" y="294" width="150" height="44" rx="2" fill="#FFF3D1" stroke="#FFB703"/>
+  <text x="99" y="313" text-anchor="middle" style="font:700 12px 'Inter', sans-serif; fill:#7A4F00;">New co-authors</text>
+  <text x="99" y="329" text-anchor="middle" style="font:600 11px 'Inter', sans-serif; fill:#B27400;">feed back in</text>
+
+  <rect x="646" y="294" width="150" height="44" rx="2" fill="#FFF3D1" stroke="#FFB703"/>
+  <text x="721" y="313" text-anchor="middle" style="font:700 12px 'Inter', sans-serif; fill:#7A4F00;">New advisors &amp;</text>
+  <text x="721" y="329" text-anchor="middle" style="font:600 11px 'Inter', sans-serif; fill:#B27400;">students added</text>
+
+  <!-- Aronnax Viewfinder Corner Marks -->
+  <g id="aronnax-corners" fill="none" stroke="#18181B" stroke-width="2">
+    <path d="M1 19 V1 H19"/>
+    <path d="M801 1 H819 V19"/>
+    <path d="M1 621 V639 H19"/>
+    <path d="M801 639 H819 V621"/>
+  </g>
+</svg>

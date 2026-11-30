@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1620 500" class="ar-svg" role="img" aria-label="Darwin Core mapping and DwCA archive anatomy">
+  <defs>
+    <marker id="dw-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#0090A3"/></marker>
+    <pattern id="dw-grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#D8D8D8"/></pattern>
+  </defs>
+  <rect x="0" y="0" width="1620" height="500" fill="#F8F9FA"/>
+  <rect x="0" y="0" width="1620" height="500" fill="url(#dw-grid)"/>
+  <!-- LEFT: Mapping table -->
+  <rect x="26" y="24" width="664" height="452" rx="2" fill="#FFFFFF" stroke="#A0A0A0"/>
+  <rect x="26" y="24" width="664" height="3" fill="#1A1A1A"/>
+  <line x1="26" y1="88" x2="690" y2="88" stroke="#D8D8D8"/>
+  <text x="50" y="52" class="svg-mono" font-size="11" fill="#0090A3">// DARWIN CORE VOCABULARY</text>
+  <text x="50" y="76" class="svg-head" font-size="19" fill="#1A1A1A">Specify 7 Fields → Global Standard Terms</text>
+  <g transform="translate(48, 108)">
+    <rect x="0" y="0" width="234" height="46" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/><text x="16" y="28" class="svg-body" font-size="14" font-weight="600" fill="#1A1A1A">Institutional Catalog #</text>
+    <line x1="242" y1="23" x2="296" y2="23" stroke="#0090A3" stroke-width="1.5" marker-end="url(#dw-arr)"/>
+    <rect x="306" y="0" width="314" height="46" rx="2" fill="#FFFFFF" stroke="#0090A3"/><text x="322" y="28" class="svg-mono" font-size="12.5" fill="#0090A3">otherCatalogNumbers</text>
+    <rect x="0" y="58" width="234" height="46" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/><text x="16" y="86" class="svg-body" font-size="14" font-weight="600" fill="#1A1A1A">Current Taxon</text>
+    <line x1="242" y1="81" x2="296" y2="81" stroke="#0090A3" stroke-width="1.5" marker-end="url(#dw-arr)"/>
+    <rect x="306" y="58" width="314" height="46" rx="2" fill="#FFFFFF" stroke="#0090A3"/><text x="322" y="86" class="svg-mono" font-size="12.5" fill="#0090A3">scientificName</text>
+    <rect x="0" y="116" width="234" height="46" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/><text x="16" y="144" class="svg-body" font-size="14" font-weight="600" fill="#1A1A1A">Geologic Age</text>
+    <line x1="242" y1="139" x2="296" y2="139" stroke="#0090A3" stroke-width="1.5" marker-end="url(#dw-arr)"/>
+    <rect x="306" y="116" width="314" height="46" rx="2" fill="#FFFFFF" stroke="#0090A3"/><text x="322" y="144" class="svg-mono" font-size="12.5" fill="#0090A3">earliestEpochOrLowestSeries</text>
+    <rect x="0" y="174" width="234" height="46" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/><text x="16" y="202" class="svg-body" font-size="14" font-weight="600" fill="#1A1A1A">Formation</text>
+    <line x1="242" y1="197" x2="296" y2="197" stroke="#0090A3" stroke-width="1.5" marker-end="url(#dw-arr)"/>
+    <rect x="306" y="174" width="314" height="46" rx="2" fill="#FFFFFF" stroke="#0090A3"/><text x="322" y="202" class="svg-mono" font-size="12.5" fill="#0090A3">lithostratigraphicTerms</text>
+    <rect x="0" y="232" width="234" height="46" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/><text x="16" y="260" class="svg-body" font-size="14" font-weight="600" fill="#1A1A1A">Horizon / Locality</text>
+    <line x1="242" y1="255" x2="296" y2="255" stroke="#0090A3" stroke-width="1.5" marker-end="url(#dw-arr)"/>
+    <rect x="306" y="232" width="314" height="46" rx="2" fill="#FFFFFF" stroke="#0090A3"/><text x="322" y="260" class="svg-mono" font-size="12.5" fill="#0090A3">verbatimLocality</text>
+    <rect x="0" y="290" width="234" height="46" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/><text x="16" y="318" class="svg-body" font-size="14" font-weight="600" fill="#1A1A1A">Cited Papers</text>
+    <line x1="242" y1="313" x2="296" y2="313" stroke="#0090A3" stroke-width="1.5" marker-end="url(#dw-arr)"/>
+    <rect x="306" y="290" width="314" height="46" rx="2" fill="#FFFFFF" stroke="#0090A3"/><text x="322" y="318" class="svg-mono" font-size="12.5" fill="#0090A3">associatedReferences</text>
+  </g>
+  <line x1="698" y1="250" x2="762" y2="250" stroke="#0090A3" stroke-width="2" marker-end="url(#dw-arr)"/>
+  <!-- CENTER: DwCA Package -->
+  <g transform="translate(774, 72)">
+    <rect x="0" y="0" width="340" height="356" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+    <rect x="0" y="0" width="340" height="3" fill="#B27400"/>
+    <text x="24" y="36" class="svg-mono" font-size="10.5" fill="#B27400">// NATIVE SPECIFY 7 EXPORT</text>
+    <text x="24" y="66" class="svg-head" font-size="22" fill="#1A1A1A">DwCA (.zip)</text>
+    <line x1="24" y1="84" x2="316" y2="84" stroke="#D8D8D8"/>
+    <g transform="translate(24, 106)">
+      <rect x="0" y="0" width="292" height="64" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/>
+      <text x="16" y="26" class="svg-mono" font-size="13" font-weight="700" fill="#0090A3">occurrence.txt</text>
+      <text x="16" y="48" class="svg-body" font-size="12.5" fill="#5C5C5C">Standardized specimen table</text>
+      <rect x="0" y="78" width="292" height="64" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/>
+      <text x="16" y="104" class="svg-mono" font-size="13" font-weight="700" fill="#0090A3">meta.xml</text>
+      <text x="16" y="126" class="svg-body" font-size="12.5" fill="#5C5C5C">Darwin Core column schema</text>
+      <rect x="0" y="156" width="292" height="64" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/>
+      <text x="16" y="182" class="svg-mono" font-size="13" font-weight="700" fill="#B27400">eml.xml</text>
+      <text x="16" y="204" class="svg-body" font-size="12.5" fill="#5C5C5C">Dataset citation, license &amp; credits</text>
+    </g>
+  </g>
+  <!-- Outputs -->
+  <path d="M1114 196 H1164 V142 H1202" fill="none" stroke="#0090A3" stroke-width="2" marker-end="url(#dw-arr)"/>
+  <path d="M1114 304 H1164 V358 H1202" fill="none" stroke="#0090A3" stroke-width="2" marker-end="url(#dw-arr)"/>
+  <g transform="translate(1214, 44)">
+    <rect x="0" y="0" width="380" height="196" rx="2" fill="#FFFFFF" stroke="#A0A0A0"/>
+    <rect x="0" y="0" width="380" height="3" fill="#0090A3"/>
+    <line x1="0" y1="62" x2="380" y2="62" stroke="#D8D8D8"/>
+    <text x="24" y="28" class="svg-mono" font-size="10.5" fill="#0090A3">// OUTPUT 01</text>
+    <text x="24" y="50" class="svg-head" font-size="17" fill="#1A1A1A">Paleo-Mex Web Portal</text>
+    <text x="24" y="92" class="svg-body" font-size="13.5" fill="#2B2B2B">• Real-time faceted search</text>
+    <text x="24" y="118" class="svg-body" font-size="13.5" fill="#2B2B2B">• Interactive distribution map</text>
+    <text x="24" y="144" class="svg-body" font-size="13.5" fill="#2B2B2B">• Formatted citations + DOIs</text>
+    <text x="24" y="170" class="svg-body" font-size="13.5" fill="#2B2B2B">• One-click CSV export</text>
+    <rect x="0" y="216" width="380" height="196" rx="2" fill="#FFFFFF" stroke="#A0A0A0"/>
+    <rect x="0" y="216" width="380" height="3" fill="#1A1A1A"/>
+    <line x1="0" y1="278" x2="380" y2="278" stroke="#D8D8D8"/>
+    <text x="24" y="244" class="svg-mono" font-size="10.5" fill="#5C5C5C">// OUTPUT 02</text>
+    <text x="24" y="266" class="svg-head" font-size="17" fill="#1A1A1A">Immediately GBIF-Ready</text>
+    <text x="24" y="308" class="svg-body" font-size="13.5" fill="#2B2B2B">• Zero spreadsheet reformatting</text>
+    <text x="24" y="334" class="svg-body" font-size="13.5" fill="#2B2B2B">• Direct IPT publication support</text>
+    <text x="24" y="360" class="svg-body" font-size="13.5" fill="#2B2B2B">• Global museum interoperability</text>
+    <text x="24" y="386" class="svg-body" font-size="13.5" fill="#2B2B2B">• FAIR scientific open data</text>
+  </g>
+  <g fill="none" stroke="#1A1A1A" stroke-width="1.5"><path d="M1 17 V1 H17"/><path d="M1603 1 H1619 V17"/><path d="M1 483 V499 H17"/><path d="M1603 499 H1619 V483"/></g>
+</svg>

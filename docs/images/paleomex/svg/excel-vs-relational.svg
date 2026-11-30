@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1620" height="600" viewBox="0 0 1620 600" role="img" aria-label="Flat Spreadsheets versus Relational Database MariaDB for Fossil Collections">
+  <defs>
+    <style>
+      .t-h1   { font: 800 22px 'Montserrat', system-ui, sans-serif; }
+      .t-h2   { font: 700 16px 'Montserrat', system-ui, sans-serif; }
+      .t-body { font: 500 14px 'Inter', 'Segoe UI', system-ui, sans-serif; fill: #2B2B2B; }
+      .t-mono { font: 600 12.5px 'Roboto Mono', ui-monospace, monospace; }
+      .t-tag  { font: 800 11.5px 'Roboto Mono', ui-monospace, monospace; letter-spacing: 0.06em; }
+    </style>
+    
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#0090A3"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1620" height="600" rx="2" fill="#F8F9FA"/>
+
+  <!-- LEFT SIDE: FLAT SPREADSHEET -->
+  <g>
+    <rect x="26" y="24" width="750" height="552" rx="2" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.25"/>
+    <path d="M26 24 h750 v70 h-750 z" fill="#FEF2F2"/>
+  </g>
+  <text x="54" y="54" class="t-tag" fill="#B91C1C">FLAT SPREADSHEET (EXCEL / CSV)</text>
+  <text x="54" y="80" class="t-h1" fill="#7F1D1D">Breaks Down as Collections Grow</text>
+
+  <!-- Messy Excel grid visual -->
+  <g transform="translate(52, 114)">
+    <!-- Table header -->
+    <rect x="0" y="0" width="698" height="36" rx="2" fill="#18181B"/>
+    <text x="16" y="23" class="t-mono" fill="#FFFFFF">Catalog#</text>
+    <text x="128" y="23" class="t-mono" fill="#FFFFFF">Taxon</text>
+    <text x="296" y="23" class="t-mono" fill="#FFFFFF">Age / Locality</text>
+    <text x="500" y="23" class="t-mono" fill="#FFFFFF">References</text>
+
+    <!-- Row 1 -->
+    <rect x="0" y="40" width="698" height="44" fill="#FFFBF0" stroke="#E4E4E7"/>
+    <text x="16" y="67" class="t-mono" fill="#18181B">IGM-4903</text>
+    <text x="128" y="67" class="t-mono" fill="#B91C1C" text-decoration="line-through">OldGenus sp.</text>
+    <text x="296" y="67" class="t-mono" fill="#B27400">"Miocene, Late"</text>
+    <text x="500" y="67" class="t-mono" fill="#5C5C5C">Smith84; Perez02...</text>
+
+    <!-- Row 2 (duplicated!) -->
+    <rect x="0" y="84" width="698" height="44" fill="#FEF2F2" stroke="#FCA5A5"/>
+    <text x="16" y="111" class="t-mono" fill="#B91C1C">IGM-4903</text>
+    <text x="128" y="111" class="t-mono" fill="#B91C1C">NewGenus sp.</text>
+    <text x="296" y="111" class="t-mono" fill="#B27400">"Late Miocene"</text>
+    <text x="500" y="111" class="t-mono" fill="#B91C1C">DUPLICATE ROW!</text>
+
+    <!-- Row 3 (overwritten legacy ID) -->
+    <rect x="0" y="128" width="698" height="44" fill="#FFFFFF" stroke="#E4E4E7"/>
+    <text x="16" y="155" class="t-mono" fill="#5C5C5C">IGCU-120?</text>
+    <text x="128" y="155" class="t-mono" fill="#18181B">Equus sp.</text>
+    <text x="296" y="155" class="t-mono" fill="#B27400">"late miocene "</text>
+    <text x="500" y="155" class="t-mono" fill="#5C5C5C">see notes col...</text>
+  </g>
+
+  <!-- Pain points list with crisp red X circles -->
+  <g transform="translate(52, 314)">
+    <g transform="translate(0, 0)">
+      <circle cx="14" cy="14" r="13" fill="#FEE2E2"/><text x="14" y="19" text-anchor="middle" style="font:800 15px sans-serif; fill:#B91C1C;">✕</text>
+      <text x="38" y="19" class="t-h2" fill="#18181B">Taxonomy updates:</text>
+      <text x="206" y="19" class="t-body">Edit hundreds of rows; history lost or overwritten</text>
+    </g>
+    <g transform="translate(0, 48)">
+      <circle cx="14" cy="14" r="13" fill="#FEE2E2"/><text x="14" y="19" text-anchor="middle" style="font:800 15px sans-serif; fill:#B91C1C;">✕</text>
+      <text x="38" y="19" class="t-h2" fill="#18181B">Multi-paper citations:</text>
+      <text x="228" y="19" class="t-body">Messy semicolon strings or duplicate rows</text>
+    </g>
+    <g transform="translate(0, 96)">
+      <circle cx="14" cy="14" r="13" fill="#FEE2E2"/><text x="14" y="19" text-anchor="middle" style="font:800 15px sans-serif; fill:#B91C1C;">✕</text>
+      <text x="38" y="19" class="t-h2" fill="#18181B">Locality typos:</text>
+      <text x="166" y="19" class="t-body">Creates "fake" ages &amp; phantom localities</text>
+    </g>
+    <g transform="translate(0, 144)">
+      <circle cx="14" cy="14" r="13" fill="#FEE2E2"/><text x="14" y="19" text-anchor="middle" style="font:800 15px sans-serif; fill:#B91C1C;">✕</text>
+      <text x="38" y="19" class="t-h2" fill="#18181B">Re-cataloging:</text>
+      <text x="166" y="19" class="t-body">Old institutional IDs buried in free-text notes</text>
+    </g>
+    <g transform="translate(0, 192)">
+      <circle cx="14" cy="14" r="13" fill="#FEE2E2"/><text x="14" y="19" text-anchor="middle" style="font:800 15px sans-serif; fill:#B91C1C;">✕</text>
+      <text x="38" y="19" class="t-h2" fill="#18181B">Multi-user chaos:</text>
+      <text x="190" y="19" class="t-mono" fill="#B91C1C">catalog_FINAL_v3_OK.xlsx</text>
+    </g>
+  </g>
+
+  <!-- CENTER VS BADGE -->
+  <circle cx="810" cy="300" r="28" fill="#18181B"/>
+  <text x="810" y="307" text-anchor="middle" style="font:800 17px 'Inter', sans-serif; fill:#00E5FF;">VS</text>
+
+  <!-- RIGHT SIDE: RELATIONAL DATABASE (MariaDB) -->
+  <g>
+    <rect x="844" y="24" width="750" height="552" rx="2" fill="#FFFFFF" stroke="#00B8CC" stroke-width="1.25"/>
+    <path d="M844 24 h750 v70 h-750 z" fill="#F0FAFC"/>
+  </g>
+  <text x="872" y="54" class="t-tag" fill="#0090A3">RELATIONAL DATABASE (MARIADB)</text>
+  <text x="872" y="80" class="t-h1" fill="#04222A">Normalized, Auditable &amp; Scalable</text>
+
+  <!-- Relational Hub Schematic -->
+  <g transform="translate(868, 114)">
+    <!-- Connectors -->
+    <line x1="350" y1="96" x2="180" y2="42" stroke="#0090A3" stroke-width="1.5" marker-end="url(#arrTeal)"/>
+    <line x1="350" y1="96" x2="520" y2="42" stroke="#0090A3" stroke-width="1.5" marker-end="url(#arrTeal)"/>
+    <line x1="350" y1="96" x2="180" y2="152" stroke="#0090A3" stroke-width="1.5" marker-end="url(#arrTeal)"/>
+    <line x1="350" y1="96" x2="520" y2="152" stroke="#0090A3" stroke-width="1.5" marker-end="url(#arrTeal)"/>
+
+    <!-- Center hub: collectionobject -->
+    <rect x="262" y="64" width="176" height="64" rx="2" fill="#18181B"/>
+    <text x="350" y="92" text-anchor="middle" class="t-mono" fill="#00E5FF">collectionobject</text>
+    <text x="350" y="112" text-anchor="middle" style="font:600 12px 'Inter', sans-serif; fill:#E4E4E7;">1 Physical Specimen</text>
+
+    <!-- Top-Left: Taxon + Determinations -->
+    <rect x="0" y="4" width="182" height="72" rx="2" fill="#F0FAFC" stroke="#0090A3" stroke-width="1.6"/>
+    <text x="91" y="29" text-anchor="middle" class="t-mono" fill="#0090A3">taxon + det</text>
+    <text x="91" y="49" text-anchor="middle" style="font:500 12px 'Inter', sans-serif; fill:#2B2B2B;">Update node once;</text>
+    <text x="91" y="65" text-anchor="middle" style="font:500 12px 'Inter', sans-serif; fill:#2B2B2B;">full history kept</text>
+
+    <!-- Top-Right: Citations -->
+    <rect x="518" y="4" width="182" height="72" rx="2" fill="#F0FAFC" stroke="#0090A3" stroke-width="1.6"/>
+    <text x="609" y="29" text-anchor="middle" class="t-mono" fill="#0090A3">citation (1:N)</text>
+    <text x="609" y="49" text-anchor="middle" style="font:500 12px 'Inter', sans-serif; fill:#2B2B2B;">Link N papers &amp;</text>
+    <text x="609" y="65" text-anchor="middle" style="font:500 12px 'Inter', sans-serif; fill:#2B2B2B;">IsFigured flags</text>
+
+    <!-- Bottom-Left: Other Identifiers -->
+    <rect x="0" y="116" width="182" height="72" rx="2" fill="#FFFBF0" stroke="#B27400" stroke-width="1.6"/>
+    <text x="91" y="141" text-anchor="middle" class="t-mono" fill="#B27400">otheridentifier</text>
+    <text x="91" y="161" text-anchor="middle" style="font:500 12px 'Inter', sans-serif; fill:#2B2B2B;">IGM, IGCU, CPC</text>
+    <text x="91" y="177" text-anchor="middle" style="font:500 12px 'Inter', sans-serif; fill:#2B2B2B;">transfer history</text>
+
+    <!-- Bottom-Right: Stratigraphy & Locality -->
+    <rect x="518" y="116" width="182" height="72" rx="2" fill="#F8F9FA" stroke="#0090A3" stroke-width="1.6"/>
+    <text x="609" y="141" text-anchor="middle" class="t-mono" fill="#1A1A1A">paleocontext</text>
+    <text x="609" y="161" text-anchor="middle" style="font:500 12px 'Inter', sans-serif; fill:#2B2B2B;">Controlled age,</text>
+    <text x="609" y="177" text-anchor="middle" style="font:500 12px 'Inter', sans-serif; fill:#2B2B2B;">formation &amp; geo</text>
+  </g>
+
+  <!-- Benefits list with crisp teal checkmarks -->
+  <g transform="translate(872, 336)">
+    <g transform="translate(0, 0)">
+      <circle cx="14" cy="14" r="13" fill="#DFF6FA"/><text x="14" y="19" text-anchor="middle" style="font:800 15px sans-serif; fill:#0090A3;">✓</text>
+      <text x="38" y="19" class="t-h2" fill="#18181B">Single source of truth:</text>
+      <text x="230" y="19" class="t-body">Edit taxon once → all linked specimens update</text>
+    </g>
+    <g transform="translate(0, 48)">
+      <circle cx="14" cy="14" r="13" fill="#DFF6FA"/><text x="14" y="19" text-anchor="middle" style="font:800 15px sans-serif; fill:#0090A3;">✓</text>
+      <text x="38" y="19" class="t-h2" fill="#18181B">Rich 1:N links:</text>
+      <text x="166" y="19" class="t-body">Multiple papers, determinations &amp; legacy IDs</text>
+    </g>
+    <g transform="translate(0, 96)">
+      <circle cx="14" cy="14" r="13" fill="#DFF6FA"/><text x="14" y="19" text-anchor="middle" style="font:800 15px sans-serif; fill:#0090A3;">✓</text>
+      <text x="38" y="19" class="t-h2" fill="#18181B">Controlled trees:</text>
+      <text x="180" y="19" class="t-body">Chronostratigraphy, lithostratigraphy &amp; geography</text>
+    </g>
+    <g transform="translate(0, 144)">
+      <circle cx="14" cy="14" r="13" fill="#DFF6FA"/><text x="14" y="19" text-anchor="middle" style="font:800 15px sans-serif; fill:#0090A3;">✓</text>
+      <text x="38" y="19" class="t-h2" fill="#18181B">Concurrent curation:</text>
+      <text x="214" y="19" class="t-body">Permissions, atomic transactions &amp; audit logs</text>
+    </g>
+  </g>
+
+  <!-- Aronnax Viewfinder Corner Marks -->
+  <g id="aronnax-corners" fill="none" stroke="#18181B" stroke-width="2">
+    <path d="M1 19 V1 H19"/>
+    <path d="M1601 1 H1619 V19"/>
+    <path d="M1 581 V599 H19"/>
+    <path d="M1601 599 H1619 V581"/>
+  </g>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1620 510" class="ar-svg" role="img" aria-label="Security boundary between internal Specify 7 vault and public Darwin Core portal">
+  <defs>
+    <marker id="ip-arrC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#0090A3"/></marker>
+    <pattern id="ip-grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#D8D8D8"/></pattern>
+  </defs>
+  <rect x="0" y="0" width="1620" height="510" fill="#F8F9FA"/>
+  <rect x="0" y="0" width="1620" height="510" fill="url(#ip-grid)"/>
+  <!-- LEFT: INTERNAL VAULT (Dark Terminal #18181B) -->
+  <g transform="translate(26, 24)">
+    <rect x="0" y="0" width="540" height="462" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+    <rect x="0" y="0" width="540" height="3" fill="#B27400"/>
+    <text x="32" y="38" class="svg-mono" font-size="11" fill="#B27400">// INTERNAL USE ONLY · VAULT</text>
+    <text x="32" y="72" class="svg-head" font-size="22" fill="#1A1A1A">Specify 7 Workspace</text>
+    <text x="32" y="96" class="svg-body" font-size="13.5" fill="#5C5C5C">Role-based permissions &amp; full edit audit trails</text>
+    <line x1="32" y1="114" x2="508" y2="114" stroke="#D8D8D8"/>
+    <g transform="translate(32, 134)">
+      <rect x="0" y="0" width="476" height="62" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/>
+      <rect x="0" y="0" width="3" height="62" fill="#B91C1C"/>
+      <text x="18" y="26" class="svg-head" font-size="15" fill="#1A1A1A">Exact GPS Coordinates</text>
+      <text x="18" y="47" class="svg-body" font-size="13" fill="#5C5C5C">Protected against looting &amp; illegal fossil collecting</text>
+      <rect x="0" y="76" width="476" height="62" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/>
+      <rect x="0" y="76" width="3" height="62" fill="#B91C1C"/>
+      <text x="18" y="102" class="svg-head" font-size="15" fill="#1A1A1A">Private 3D Models &amp; Media</text>
+      <text x="18" y="123" class="svg-mono" font-size="12" fill="#B27400">IsPublic = 0  <tspan class="svg-body" fill="#5C5C5C">never exposed externally</tspan></text>
+      <rect x="0" y="152" width="476" height="62" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/>
+      <rect x="0" y="152" width="3" height="62" fill="#5C5C5C"/>
+      <text x="18" y="178" class="svg-head" font-size="15" fill="#1A1A1A">Unpublished Research &amp; Loans</text>
+      <text x="18" y="199" class="svg-body" font-size="13" fill="#5C5C5C">Field numbers, internal notes &amp; active loans</text>
+      <rect x="0" y="228" width="476" height="62" rx="2" fill="#F8F9FA" stroke="#0090A3"/>
+      <rect x="0" y="228" width="3" height="62" fill="#0090A3"/>
+      <text x="18" y="254" class="svg-head" font-size="15" fill="#0090A3">Verified Taxonomic &amp; Citation Core</text>
+      <text x="18" y="275" class="svg-body" font-size="13" fill="#2B2B2B">Approved published specimen records</text>
+    </g>
+  </g>
+  <!-- CENTER: FILTER GATE -->
+  <g transform="translate(580, 48)">
+    <line x1="-14" y1="142" x2="72" y2="142" stroke="#B91C1C" stroke-width="1.8" stroke-dasharray="5 4"/>
+    <rect x="70" y="127" width="30" height="30" rx="2" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.5"/>
+    <text x="85" y="148" text-anchor="middle" class="svg-mono" font-size="15" font-weight="700" fill="#B91C1C">✕</text>
+    <line x1="-14" y1="218" x2="72" y2="218" stroke="#B91C1C" stroke-width="1.8" stroke-dasharray="5 4"/>
+    <rect x="70" y="203" width="30" height="30" rx="2" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.5"/>
+    <text x="85" y="224" text-anchor="middle" class="svg-mono" font-size="15" font-weight="700" fill="#B91C1C">✕</text>
+    <line x1="-14" y1="368" x2="452" y2="368" stroke="#0090A3" stroke-width="2.6" marker-end="url(#ip-arrC)"/>
+    <g transform="translate(116, 12)">
+      <rect x="0" y="0" width="228" height="398" rx="2" fill="#FFFFFF" stroke="#A0A0A0"/>
+      <rect x="0" y="0" width="228" height="3" fill="#B27400"/>
+      <line x1="0" y1="74" x2="228" y2="74" stroke="#D8D8D8"/>
+      <text x="114" y="32" text-anchor="middle" class="svg-mono" font-size="10" fill="#B27400">// CONTROLLED EXPORT</text>
+      <text x="114" y="56" text-anchor="middle" class="svg-head" font-size="17" fill="#1A1A1A">DwCA Filter Gate</text>
+      <g transform="translate(80, 98)">
+        <path d="M34 4 L64 14 V38 C64 56 51 68 34 76 C17 68 4 56 4 38 V14 Z" fill="#F8F9FA" stroke="#18181B" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M22 40 L30 48 L48 30" fill="none" stroke="#0090A3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="114" y="212" text-anchor="middle" class="svg-mono" font-size="12" font-weight="700" fill="#B91C1C">BLOCKED / REDACTED</text>
+      <text x="114" y="234" text-anchor="middle" class="svg-body" font-size="12.5" fill="#5C5C5C">Exact GPS · Private 3D</text>
+      <text x="114" y="252" text-anchor="middle" class="svg-body" font-size="12.5" fill="#5C5C5C">Loans · Unpublished data</text>
+      <line x1="24" y1="278" x2="204" y2="278" stroke="#D8D8D8"/>
+      <text x="114" y="308" text-anchor="middle" class="svg-mono" font-size="12" font-weight="700" fill="#0090A3">APPROVED SNAPSHOT</text>
+      <text x="114" y="330" text-anchor="middle" class="svg-body" font-size="12.5" fill="#5C5C5C">Saved Specify query →</text>
+      <text x="114" y="350" text-anchor="middle" class="svg-mono" font-size="12" fill="#1A1A1A">Darwin Core ZIP</text>
+    </g>
+  </g>
+  <!-- RIGHT: OPEN PUBLIC PORTAL (Clean Light Laboratory #FFFFFF) -->
+  <g transform="translate(1054, 24)">
+    <rect x="0" y="0" width="540" height="462" rx="2" fill="#FFFFFF" stroke="#0090A3" stroke-width="1.2"/>
+    <rect x="0" y="0" width="540" height="3" fill="#0090A3"/>
+    <text x="32" y="38" class="svg-mono" font-size="11" fill="#0090A3">// OPEN SCIENTIFIC ACCESS</text>
+    <text x="32" y="72" class="svg-head" font-size="22" fill="#1A1A1A">Public Web Portal + GBIF</text>
+    <text x="32" y="96" class="svg-mono" font-size="12" fill="#5C5C5C">museovirtualnacional.com/paleo-mex/</text>
+    <line x1="32" y1="114" x2="508" y2="114" stroke="#D8D8D8"/>
+    <g transform="translate(32, 134)">
+      <rect x="0" y="0" width="476" height="62" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/>
+      <rect x="0" y="0" width="3" height="62" fill="#0090A3"/>
+      <text x="18" y="26" class="svg-head" font-size="15" fill="#1A1A1A">[✓] Safe Specimen Discovery</text>
+      <text x="18" y="47" class="svg-body" font-size="13" fill="#5C5C5C">Catalog #, institution, taxon, age &amp; formation</text>
+      <rect x="0" y="76" width="476" height="62" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/>
+      <rect x="0" y="76" width="3" height="62" fill="#0090A3"/>
+      <text x="18" y="102" class="svg-head" font-size="15" fill="#1A1A1A">[✓] Generalized Locality &amp; Map</text>
+      <text x="18" y="123" class="svg-body" font-size="13" fill="#5C5C5C">State / municipality level — zero site exposure</text>
+      <rect x="0" y="152" width="476" height="62" rx="2" fill="#F8F9FA" stroke="#D8D8D8"/>
+      <rect x="0" y="152" width="3" height="62" fill="#0090A3"/>
+      <text x="18" y="178" class="svg-head" font-size="15" fill="#1A1A1A">[✓] Full Formatted Citations + DOIs</text>
+      <text x="18" y="199" class="svg-body" font-size="13" fill="#5C5C5C">Every record traceable to its published source</text>
+      <rect x="0" y="228" width="476" height="62" rx="2" fill="#F8F9FA" stroke="#0090A3"/>
+      <rect x="0" y="228" width="3" height="62" fill="#1A1A1A"/>
+      <text x="18" y="254" class="svg-head" font-size="15" fill="#1A1A1A">[✓] Faceted Search, CSV &amp; GBIF-Ready</text>
+      <text x="18" y="275" class="svg-body" font-size="13" fill="#5C5C5C">Instant interoperability with global biodiversity networks</text>
+    </g>
+  </g>
+  <g fill="none" stroke="#1A1A1A" stroke-width="1.5"><path d="M1 17 V1 H17"/><path d="M1603 1 H1619 V17"/><path d="M1 493 V509 H17"/><path d="M1603 509 H1619 V493"/></g>
+</svg>
